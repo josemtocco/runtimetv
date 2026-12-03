@@ -1,1 +1,52 @@
+name: Atualizar lista Runtime TV M3U
 
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: runtime-tv-playlist
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Gerar playlist incremental
+        env:
+          RUNTIME_LANGUAGE: pt
+          RUNTIME_COUNTRY: BR
+          RUNTIME_MAX_RESULTS: 500
+          MIN_CHANNELS: 1
+        run: python gerar_m3u.py
+
+      - name: Salvar catálogo e playlist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalogo.json playlists/runtime-tv.m3u
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza playlist Runtime TV"
+            git push
+          else
+            echo "Nenhuma alteração na playlist."
+          fi

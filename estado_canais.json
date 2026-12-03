@@ -18,7 +18,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4142392,
+      "bytes": 4303132,
       "video_decodificado": true,
       "feed_direto": "https://rnw-rn-rewrite-source.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8",
       "quadros": 90,
@@ -37,10 +37,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893339+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650708+00:00",
     "url": "https://rnw-rn-rewrite-source.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893339+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650708+00:00"
   },
   "13921": {
     "id": "13921",
@@ -60,7 +60,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4173788,
+      "bytes": 4191272,
       "video_decodificado": true,
       "feed_direto": "https://mul-cdmx.otteravision.com/mul/cdmx/cdmx_720.m3u8",
       "quadros": 90,
@@ -79,10 +79,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893352+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650720+00:00",
     "url": "https://mul-cdmx.otteravision.com/mul/cdmx/cdmx_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893352+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650720+00:00"
   },
   "16047": {
     "id": "16047",
@@ -117,7 +117,7 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893360+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650727+00:00",
     "url": "https://amg00627-banijay-amg00627c9-plex-us-1999.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-plexus/playlist.m3u8",
     "publicado": true,
     "ultima_confirmacao_video": "2026-12-03T17:03:26.880098+00:00"
@@ -139,7 +139,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4149160,
+      "bytes": 4179804,
       "video_decodificado": true,
       "feed_direto": "https://run-runfl.otteravision.com/run/runfl/runfl_720.m3u8",
       "quadros": 75,
@@ -158,10 +158,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893367+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650733+00:00",
     "url": "https://run-runfl.otteravision.com/run/runfl/runfl_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893367+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650733+00:00"
   },
   "6800": {
     "id": "6800",
@@ -182,7 +182,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4157056,
+      "bytes": 4199544,
       "video_decodificado": true,
       "feed_direto": "https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8",
       "quadros": 75,
@@ -201,10 +201,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893374+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650739+00:00",
     "url": "https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893374+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650739+00:00"
   },
   "12971": {
     "id": "12971",
@@ -226,7 +226,7 @@
       "status": "inconclusivo",
       "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)"
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893380+00:00"
+    "ultimo_encontro": "2026-12-03T17:12:49.650744+00:00"
   },
   "13923": {
     "id": "13923",
@@ -245,7 +245,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4170216,
+      "bytes": 4176796,
       "video_decodificado": true,
       "feed_direto": "https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8",
       "quadros": 90,
@@ -264,10 +264,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893386+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650750+00:00",
     "url": "https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893386+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650750+00:00"
   },
   "4675": {
     "id": "4675",
@@ -288,7 +288,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4268352,
+      "bytes": 4158184,
       "video_decodificado": true,
       "feed_direto": "https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8",
       "quadros": 75,
@@ -307,10 +307,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893392+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650756+00:00",
     "url": "https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893392+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650756+00:00"
   },
   "2967": {
     "id": "2967",
@@ -331,7 +331,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 3775228,
+      "bytes": 2644408,
       "video_decodificado": true,
       "feed_direto": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8",
       "quadros": 75,
@@ -350,10 +350,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893398+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650761+00:00",
     "url": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893398+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650761+00:00"
   },
   "4677": {
     "id": "4677",
@@ -374,7 +374,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4182060,
+      "bytes": 4147844,
       "video_decodificado": true,
       "feed_direto": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8",
       "quadros": 75,
@@ -393,10 +393,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893405+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650767+00:00",
     "url": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893405+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650767+00:00"
   },
   "3484": {
     "id": "3484",
@@ -415,7 +415,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4125096,
+      "bytes": 4368556,
       "video_decodificado": true,
       "feed_direto": "",
       "quadros": 72,
@@ -434,10 +434,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893411+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650772+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6121",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893411+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650772+00:00"
   },
   "12048": {
     "id": "12048",
@@ -472,7 +472,7 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893417+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650777+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178",
     "publicado": true,
     "ultima_confirmacao_video": "2026-12-03T17:03:26.880155+00:00"
@@ -494,7 +494,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4197476,
+      "bytes": 4232632,
       "video_decodificado": true,
       "feed_direto": "https://mul-cea.otteravision.com/mul/cea/cea_720.m3u8",
       "quadros": 90,
@@ -513,10 +513,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893422+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650782+00:00",
     "url": "https://mul-cea.otteravision.com/mul/cea/cea_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893422+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650782+00:00"
   },
   "20389": {
     "id": "20389",
@@ -535,7 +535,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4160440,
+      "bytes": 4169652,
       "video_decodificado": true,
       "feed_direto": "https://wbd-xat.otteravision.com/wbd/xat/xat_720.m3u8",
       "quadros": 75,
@@ -554,10 +554,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893429+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650788+00:00",
     "url": "https://wbd-xat.otteravision.com/wbd/xat/xat_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893429+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650788+00:00"
   },
   "6806": {
     "id": "6806",
@@ -578,7 +578,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4241656,
+      "bytes": 4142580,
       "video_decodificado": true,
       "feed_direto": "https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8",
       "quadros": 75,
@@ -597,10 +597,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893435+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650793+00:00",
     "url": "https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893435+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650793+00:00"
   },
   "6804": {
     "id": "6804",
@@ -621,7 +621,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4189580,
+      "bytes": 4383408,
       "video_decodificado": true,
       "feed_direto": "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8",
       "quadros": 75,
@@ -640,10 +640,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893442+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650798+00:00",
     "url": "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893442+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650798+00:00"
   },
   "11807": {
     "id": "11807",
@@ -664,7 +664,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4088248,
+      "bytes": 4205748,
       "video_decodificado": true,
       "feed_direto": "https://tg-tg-br.otteravision.com/tg/tg_br/tg_br_720.m3u8",
       "quadros": 90,
@@ -683,10 +683,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893448+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650803+00:00",
     "url": "https://tg-tg-br.otteravision.com/tg/tg_br/tg_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893448+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650803+00:00"
   },
   "14529": {
     "id": "14529",
@@ -709,7 +709,7 @@
       "status": "inconclusivo",
       "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)"
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893453+00:00"
+    "ultimo_encontro": "2026-12-03T17:12:49.650807+00:00"
   },
   "15611": {
     "id": "15611",
@@ -728,7 +728,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4128668,
+      "bytes": 3995376,
       "video_decodificado": true,
       "feed_direto": "https://azt-dep.otteravision.com/azt/dep/dep_720p_high.m3u8",
       "quadros": 90,
@@ -747,10 +747,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893459+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650811+00:00",
     "url": "https://azt-dep.otteravision.com/azt/dep/dep_720p_high.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893459+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650811+00:00"
   },
   "3269": {
     "id": "3269",
@@ -769,7 +769,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4494328,
+      "bytes": 4346372,
       "video_decodificado": true,
       "feed_direto": "https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8",
       "quadros": 75,
@@ -788,10 +788,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893465+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650816+00:00",
     "url": "https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893465+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650816+00:00"
   },
   "6802": {
     "id": "6802",
@@ -812,7 +812,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4103288,
+      "bytes": 4196912,
       "video_decodificado": true,
       "feed_direto": "https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8",
       "quadros": 75,
@@ -831,10 +831,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893471+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650821+00:00",
     "url": "https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893471+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650821+00:00"
   },
   "6581": {
     "id": "6581",
@@ -853,7 +853,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-      "bytes": 4458044,
+      "bytes": 4242784,
       "video_decodificado": true,
       "feed_direto": "https://run-rss.otteravision.com/run/rss/rss_720.m3u8",
       "quadros": 75,
@@ -872,9 +872,9 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T17:10:58.893476+00:00",
+    "ultimo_encontro": "2026-12-03T17:12:49.650825+00:00",
     "url": "https://run-rss.otteravision.com/run/rss/rss_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T17:10:58.893476+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:12:49.650825+00:00"
   }
 }

@@ -18,7 +18,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864
 #EXTINF:-1 tvg-id="runtime.15611" tvg-name="Nitro" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/Hnl6MS4-zTgHgX87Dr_Dbv7Qdjoq2dYBqxMxTvgKIko.jpg" group-title="Deportes",Nitro
 #EXTGRP:Deportes
-https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12.5&id=823&device_type=desktop&platform=web&partner=internal&language=pt-br&max_bitrate=2500&preferred_bitrate=1500&getads=getads&custom_param_0=&custom_param_1=desktop&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=web&timestamp=1796315907&ip=35.208.1.26&override_expiration=1500&sign=nUbyycgnw8%2Beys09d%2FHgvKLyvWPVBaK13FHIIC7bj%2BY%3D
+https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12.5&id=823&device_type=desktop&platform=web&partner=internal&language=pt-br&max_bitrate=2500&preferred_bitrate=1500&getads=getads&custom_param_0=&custom_param_1=desktop&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=web&timestamp=1796317103&ip=20.29.31.211&override_expiration=1500&sign=LZrV5tGRlrzHF1HkOZQu%2FckewmddYRZNc6giamU%2FXZQ%3D
 #EXTINF:-1 tvg-id="runtime.12048" tvg-name="Moviesphere Brazil" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg" group-title="Drama",Moviesphere Brazil
 #EXTGRP:Drama
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178

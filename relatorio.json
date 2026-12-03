@@ -1,0 +1,718 @@
+{
+  "data_utc": "2026-12-03T16:38:22.023405+00:00",
+  "pais_catalogo": "BR",
+  "tipo": "Canais ao vivo; não inclui filmes VOD",
+  "validacao": "HLS, segmentos e quadro decodificado; não apenas HTTP 200",
+  "status_execucao": "concluido",
+  "cobertura": [
+    {
+      "endpoint": "getobjects",
+      "parametros": {
+        "object_type": "linear_channel"
+      },
+      "paginas": [
+        {
+          "inicio": 0,
+          "anunciados": "22",
+          "retornados": 22
+        },
+        {
+          "inicio": 22,
+          "anunciados": "22",
+          "retornados": 0
+        }
+      ],
+      "fim_confirmado": true,
+      "objetos_unicos": 22
+    },
+    {
+      "endpoint": "getobjects",
+      "parametros": {
+        "object_type": "video",
+        "video_type": "linear"
+      },
+      "paginas": [
+        {
+          "inicio": 0,
+          "anunciados": "25",
+          "retornados": 23
+        },
+        {
+          "inicio": 23,
+          "anunciados": "25",
+          "retornados": 0
+        }
+      ],
+      "fim_confirmado": true,
+      "objetos_unicos": 23
+    }
+  ],
+  "objetos_sem_transmissao": [
+    {
+      "id": "19257",
+      "nome": "Runtime Español",
+      "motivo": "Objeto sem linear_channel_id"
+    }
+  ],
+  "encontrados": 22,
+  "testes": {
+    "ativo": 20,
+    "inativo": 0,
+    "inconclusivo": 2
+  },
+  "canais_na_lista": 20,
+  "entradas_m3u": 23,
+  "entradas_confirmadas": 23,
+  "novos_publicados": [
+    "11708",
+    "13921",
+    "16047",
+    "6814",
+    "6800",
+    "13923",
+    "4675",
+    "2967",
+    "4677",
+    "3484",
+    "12048",
+    "13919",
+    "20389",
+    "6806",
+    "6804",
+    "11807",
+    "15611",
+    "3269",
+    "6802",
+    "6581"
+  ],
+  "removidos_apos_6_falhas": [],
+  "contadores_congelados_por_falha_global": false,
+  "canais": [
+    {
+      "id": "11708",
+      "video_id": "11709",
+      "nome": "Record News",
+      "categorias": [
+        "News"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/record_news_thumbnail.png",
+      "pagina": "https://www.runtime.tv/pt-br/linear/record-news",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4207816,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2018/05/record-news.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2018/05/record-news.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "13921",
+      "video_id": "13922",
+      "nome": "Canal 6 CDMX",
+      "categorias": [
+        "Familia",
+        "Entertainment"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/iLulYrBX1GWzxXXlZ4Mr1e5qi8qXgkmd0FqEK01LHdo.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/canal-6-cdmx",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4203868,
+        "video_decodificado": true,
+        "origem": "entrada_publica_ottera",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "16047",
+      "video_id": "16048",
+      "nome": "Masterchef Brazil",
+      "categorias": [
+        "Entertainment",
+        "Television"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_masterchefbrasil_logo_1920x1080_-_suraj_s.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/masterchef-brazil",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 3660924,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "6814",
+      "video_id": "6815",
+      "nome": "Runtime Familia",
+      "categorias": [
+        "Familia"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/runtime-familia",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4422136,
+        "video_decodificado": true,
+        "origem": "entrada_publica_ottera",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "6800",
+      "video_id": "6801",
+      "nome": "CinEspanto",
+      "categorias": [
+        "Thriller"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_cinespanto_16x9_1.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/cinespanto",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4182436,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "12971",
+      "video_id": "12972",
+      "nome": "Tratamento de Choque",
+      "categorias": [
+        "Comédia"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/c5320c0e-angermanagement_runtime_channeltitle_1920x1080.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/tratamento-de-choque",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "inconclusivo",
+        "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)"
+      },
+      "falhas_consecutivas": 0,
+      "publicado": false
+    },
+    {
+      "id": "13923",
+      "video_id": "13924",
+      "nome": "Milenio Televisión",
+      "categorias": [
+        "News"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/QeC3XCHvkfJ5r1cyhW_5wyQ0Hs28MqxgN0gK712Mrug.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/milenio-television",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4182060,
+        "video_decodificado": true,
+        "origem": "entrada_publica_ottera",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "4675",
+      "video_id": "4676",
+      "nome": "Runtime Ação",
+      "categorias": [
+        "Ação"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_action_bg.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/runtime-acao",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4091256,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2019/04/runtime-acao.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2019/04/runtime-acao.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "2967",
+      "video_id": "2968",
+      "nome": "Runtime",
+      "categorias": [
+        "Brazil"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/runtime",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4184316,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2022/02/runtime.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2022/02/runtime.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "4677",
+      "video_id": "4678",
+      "nome": "Runtime Comédia",
+      "categorias": [
+        "Comédia"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/br_comedy_bg.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/runtime-comedia",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4035232,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2019/04/runtime-comedia.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2019/04/runtime-comedia.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "3484",
+      "video_id": "3485",
+      "nome": "Runtime",
+      "categorias": [
+        "Runtime"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_en_1920x1080.jpg",
+      "pagina": "https://www.runtime.tv/linear/runtime-7",
+      "idioma": "en",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4214208,
+        "video_decodificado": true,
+        "origem": "entrada_publica_ottera",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "12048",
+      "video_id": "12049",
+      "nome": "Moviesphere Brazil",
+      "categorias": [
+        "Drama",
+        "Romance"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/moviesphere-brazil",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 3620880,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "13919",
+      "video_id": "13920",
+      "nome": "C4 en Alerta",
+      "categorias": [
+        "News"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/psl9-8liWInQ54YdieWyOXhQqJTJ3BSwQN2WKhTA4sc.jpg",
+      "pagina": "https://www.runtime.tv/linear/c4-en-alerta",
+      "idioma": "en",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4177360,
+        "video_decodificado": true,
+        "origem": "entrada_publica_ottera",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "20389",
+      "video_id": "20390",
+      "nome": "Xataka",
+      "categorias": [
+        "High-Tech"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/LNKEeanyFUfndPOSDNDss7F3vyt9gsrHTQVAYw3K8_Q.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/xataka",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4220036,
+        "video_decodificado": true,
+        "origem": "entrada_publica_ottera",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "6806",
+      "video_id": "6807",
+      "nome": "Runtime Familia",
+      "categorias": [
+        "Família"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9_3_0.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/runtime-familia",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4176420,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2019/07/runtime-familia.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2019/07/runtime-familia.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "6804",
+      "video_id": "6805",
+      "nome": "Runtime Romance",
+      "categorias": [
+        "Romance"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/runtime-romance",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4195784,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2019/04/runtime-romance.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2019/04/runtime-romance.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "11807",
+      "video_id": "11808",
+      "nome": "Toon Goggles em português",
+      "categorias": [
+        "Animação"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/uLDVczoJETxKCu1UvzcUeCk5yNN8c-Dm2UuMf7ybPQw.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/toon-goggles-em-portugues",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4411420,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2020/12/toon-goggles-brasil.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2020/12/toon-goggles-brasil.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "14529",
+      "video_id": "14530",
+      "nome": "TV ZYN",
+      "categorias": [
+        "Entertainment",
+        "Teens"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/tv_zyn_thumbnail.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/tv-zyn",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "inconclusivo",
+        "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)"
+      },
+      "falhas_consecutivas": 0,
+      "publicado": false
+    },
+    {
+      "id": "15611",
+      "video_id": "15612",
+      "nome": "Nitro",
+      "categorias": [
+        "Deportes"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/Hnl6MS4-zTgHgX87Dr_Dbv7Qdjoq2dYBqxMxTvgKIko.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/nitro",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 3974320,
+        "video_decodificado": true,
+        "origem": "player_runtime",
+        "tentativas": [
+          {
+            "origem": "player_runtime",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "3269",
+      "video_id": "3270",
+      "nome": "Runtime Español",
+      "categorias": [
+        "Runtime"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_ush_1920x1080_1.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/runtime-espanol",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 3968868,
+        "video_decodificado": true,
+        "origem": "entrada_publica_ottera",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "6802",
+      "video_id": "6803",
+      "nome": "Runtime Crime",
+      "categorias": [
+        "Crime"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_crime_16x9_1.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/runtime-crime",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4238084,
+        "video_decodificado": true,
+        "origem": "https://www.olhosnatv.com.br/2019/04/runtime-crime.html",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2019/04/runtime-crime.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "6581",
+      "video_id": "6582",
+      "nome": "Runtime Series",
+      "categorias": [
+        "Runtime Spain"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/runtime-series",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
+        "bytes": 4178112,
+        "video_decodificado": true,
+        "origem": "entrada_publica_ottera",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "4675": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552",
+      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-acao.html"
+    },
+    {
+      "url": "https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8",
+      "origem": "https://gist.github.com/RicardoDark/863368cd5b23f4802bfae5190a1061eb"
+    }
+  ],
+  "4677": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553",
+      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-comedia.html"
+    },
+    {
+      "url": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8",
+      "origem": "https://gist.github.com/RicardoDark/863368cd5b23f4802bfae5190a1061eb"
+    }
+  ],
+  "6800": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865",
+      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html"
+    }
+  ],
+  "6802": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864",
+      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-crime.html"
+    },
+    {
+      "url": "https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8",
+      "origem": "https://gist.github.com/RicardoDark/863368cd5b23f4802bfae5190a1061eb"
+    }
+  ],
+  "6804": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866",
+      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-romance.html"
+    },
+    {
+      "url": "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8",
+      "origem": "https://gist.github.com/RicardoDark/863368cd5b23f4802bfae5190a1061eb"
+    }
+  ],
+  "6806": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589",
+      "origem": "https://www.olhosnatv.com.br/2019/07/runtime-familia.html"
+    },
+    {
+      "url": "https://run-rufb.otteravision.com/run/rufb/rufb.m3u8",
+      "origem": "https://gist.github.com/RicardoDark/863368cd5b23f4802bfae5190a1061eb"
+    }
+  ],
+  "2967": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153",
+      "origem": "https://www.olhosnatv.com.br/2022/02/runtime.html"
+    }
+  ],
+  "12048": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178",
+      "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html"
+    }
+  ],
+  "16047": [
+    {
+      "url": "https://amg00627-banijay-amg00627c9-plex-us-1999.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-plexus/playlist.m3u8",
+      "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html"
+    }
+  ],
+  "11807": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=274",
+      "origem": "https://www.olhosnatv.com.br/2020/12/toon-goggles-brasil.html"
+    }
+  ],
+  "11708": [
+    {
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431",
+      "origem": "https://www.olhosnatv.com.br/2018/05/record-news.html"
+    }
+  ]
+}

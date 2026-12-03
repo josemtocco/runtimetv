@@ -1,0 +1,296 @@
+{
+  "11708": {
+    "id": "11708",
+    "video_id": "11709",
+    "nome": "Record News",
+    "categorias": [
+      "News"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/record_news_thumbnail.png",
+    "pagina": "https://www.runtime.tv/pt-br/linear/record-news",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "13921": {
+    "id": "13921",
+    "video_id": "13922",
+    "nome": "Canal 6 CDMX",
+    "categorias": [
+      "Familia",
+      "Entertainment"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/iLulYrBX1GWzxXXlZ4Mr1e5qi8qXgkmd0FqEK01LHdo.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/canal-6-cdmx",
+    "idioma": "es",
+    "paises_permitidos": []
+  },
+  "16047": {
+    "id": "16047",
+    "video_id": "16048",
+    "nome": "Masterchef Brazil",
+    "categorias": [
+      "Entertainment",
+      "Television"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_masterchefbrasil_logo_1920x1080_-_suraj_s.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/masterchef-brazil",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "6814": {
+    "id": "6814",
+    "video_id": "6815",
+    "nome": "Runtime Familia",
+    "categorias": [
+      "Familia"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/runtime-familia",
+    "idioma": "es",
+    "paises_permitidos": []
+  },
+  "6800": {
+    "id": "6800",
+    "video_id": "6801",
+    "nome": "CinEspanto",
+    "categorias": [
+      "Thriller"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_cinespanto_16x9_1.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/cinespanto",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "12971": {
+    "id": "12971",
+    "video_id": "12972",
+    "nome": "Tratamento de Choque",
+    "categorias": [
+      "Comédia"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/c5320c0e-angermanagement_runtime_channeltitle_1920x1080.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/tratamento-de-choque",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "13923": {
+    "id": "13923",
+    "video_id": "13924",
+    "nome": "Milenio Televisión",
+    "categorias": [
+      "News"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/QeC3XCHvkfJ5r1cyhW_5wyQ0Hs28MqxgN0gK712Mrug.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/milenio-television",
+    "idioma": "es",
+    "paises_permitidos": []
+  },
+  "4675": {
+    "id": "4675",
+    "video_id": "4676",
+    "nome": "Runtime Ação",
+    "categorias": [
+      "Ação"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_action_bg.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-acao",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "2967": {
+    "id": "2967",
+    "video_id": "2968",
+    "nome": "Runtime",
+    "categorias": [
+      "Brazil"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "4677": {
+    "id": "4677",
+    "video_id": "4678",
+    "nome": "Runtime Comédia",
+    "categorias": [
+      "Comédia"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/br_comedy_bg.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-comedia",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "3484": {
+    "id": "3484",
+    "video_id": "3485",
+    "nome": "Runtime",
+    "categorias": [
+      "Runtime"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_en_1920x1080.jpg",
+    "pagina": "https://www.runtime.tv/linear/runtime-7",
+    "idioma": "en",
+    "paises_permitidos": []
+  },
+  "12048": {
+    "id": "12048",
+    "video_id": "12049",
+    "nome": "Moviesphere Brazil",
+    "categorias": [
+      "Drama",
+      "Romance"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/moviesphere-brazil",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "13919": {
+    "id": "13919",
+    "video_id": "13920",
+    "nome": "C4 en Alerta",
+    "categorias": [
+      "News"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/psl9-8liWInQ54YdieWyOXhQqJTJ3BSwQN2WKhTA4sc.jpg",
+    "pagina": "https://www.runtime.tv/linear/c4-en-alerta",
+    "idioma": "en",
+    "paises_permitidos": []
+  },
+  "20389": {
+    "id": "20389",
+    "video_id": "20390",
+    "nome": "Xataka",
+    "categorias": [
+      "High-Tech"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/LNKEeanyFUfndPOSDNDss7F3vyt9gsrHTQVAYw3K8_Q.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/xataka",
+    "idioma": "es",
+    "paises_permitidos": []
+  },
+  "6806": {
+    "id": "6806",
+    "video_id": "6807",
+    "nome": "Runtime Familia",
+    "categorias": [
+      "Família"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9_3_0.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-familia",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "6804": {
+    "id": "6804",
+    "video_id": "6805",
+    "nome": "Runtime Romance",
+    "categorias": [
+      "Romance"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-romance",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "11807": {
+    "id": "11807",
+    "video_id": "11808",
+    "nome": "Toon Goggles em português",
+    "categorias": [
+      "Animação"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/uLDVczoJETxKCu1UvzcUeCk5yNN8c-Dm2UuMf7ybPQw.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/toon-goggles-em-portugues",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "14529": {
+    "id": "14529",
+    "video_id": "14530",
+    "nome": "TV ZYN",
+    "categorias": [
+      "Entertainment",
+      "Teens"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/tv_zyn_thumbnail.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/tv-zyn",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "15611": {
+    "id": "15611",
+    "video_id": "15612",
+    "nome": "Nitro",
+    "categorias": [
+      "Deportes"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/Hnl6MS4-zTgHgX87Dr_Dbv7Qdjoq2dYBqxMxTvgKIko.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/nitro",
+    "idioma": "es",
+    "paises_permitidos": []
+  },
+  "3269": {
+    "id": "3269",
+    "video_id": "3270",
+    "nome": "Runtime Español",
+    "categorias": [
+      "Runtime"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_ush_1920x1080_1.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/runtime-espanol",
+    "idioma": "es",
+    "paises_permitidos": []
+  },
+  "6802": {
+    "id": "6802",
+    "video_id": "6803",
+    "nome": "Runtime Crime",
+    "categorias": [
+      "Crime"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_crime_16x9_1.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-crime",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "6581": {
+    "id": "6581",
+    "video_id": "6582",
+    "nome": "Runtime Series",
+    "categorias": [
+      "Runtime Spain"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/runtime-series",
+    "idioma": "es",
+    "paises_permitidos": []
+  }
+}

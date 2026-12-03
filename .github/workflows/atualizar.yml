@@ -1,52 +1,76 @@
-name: Atualizar lista Runtime TV M3U
+name: Atualizar Runtime ao vivo
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: '17 */6 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - 'gerar_m3u.py'
+      - 'test_gerar_m3u.py'
+      - 'fontes_alternativas.json'
+      - '.github/workflows/atualizar.yml'
 
 permissions:
   contents: write
 
 concurrency:
-  group: runtime-tv-playlist
+  group: runtime-live-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 35
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-          cache: pip
-
-      - name: Instalar dependências
-        run: pip install -r requirements.txt
-
-      - name: Gerar playlist incremental
-        env:
-          RUNTIME_LANGUAGE: pt
-          RUNTIME_COUNTRY: BR
-          RUNTIME_MAX_RESULTS: 500
-          MIN_CHANNELS: 1
-        run: python gerar_m3u.py
-
-      - name: Salvar catálogo e playlist
+          python-version: '3.12'
+      - name: Instalar validador de vídeo
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/catalogo.json playlists/runtime-tv.m3u
-          if ! git diff --cached --quiet; then
-            git commit -m "Atualiza playlist Runtime TV"
-            git push
-          else
-            echo "Nenhuma alteração na playlist."
-          fi
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+      - name: Testes automáticos da lógica
+        run: python -m unittest -v test_gerar_m3u
+      - name: Coletar, testar reprodução e publicar
+        env:
+          BRANCH: ${{ github.ref_name }}
+        shell: bash
+        run: |
+          set -u
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            code=0
+            python gerar_m3u.py --pais BR --workers 6 || code=$?
+            files=()
+            for file in lista.m3u lista_confirmada.m3u estado_canais.json catalogo_canais.json relatorio.json; do
+              if [ -f "$file" ]; then files+=("$file"); fi
+            done
+            if [ ${#files[@]} -eq 0 ]; then exit 1; fi
+            git add -- "${files[@]}"
+            if git diff --cached --quiet; then exit "$code"; fi
+            git commit -m 'Atualizar Runtime: catálogo, reprodução e estado'
+            if git push origin "HEAD:$BRANCH"; then exit "$code"; fi
+            if [ "$attempt" = 5 ]; then echo 'Não foi possível publicar após 5 tentativas'; exit 1; fi
+            # Não faz merge/rebase de listas ou de contadores regenerados.
+            # Descartar commit não publicado e recalcular sobre estado remoto atual.
+            git fetch origin "$BRANCH" || exit 1
+            git reset --hard "origin/$BRANCH" || exit 1
+            sleep 5
+          done
+      - name: Anexar diagnóstico da execução
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: runtime-diagnostico-${{ github.run_id }}
+          path: |
+            relatorio.json
+            catalogo_canais.json
+            lista.m3u
+          if-no-files-found: warn
+          retention-days: 14

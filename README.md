@@ -1,3 +1,15 @@
+## Correção de reprodução — versão revisada
+
+A falha relatada no VLC/SS IPTV não foi reproduzida neste ambiente. Portanto, não se pode afirmar que o intermediário de anúncios foi a causa comprovada.
+
+Nesta revisão, o gerador prefere o feed HLS direto da OTTera **apenas após confirmar a reprodução pela URL**, com decodificação de vídeo e áudio. O feed é derivado dos segmentos públicos do canal e verificado; não é publicado apenas por ter sido inferido. Quando o feed direto não passa, o endereço original só é aceito após o mesmo teste de reprodução.
+
+Resultado desta revisão: 22 transmissões encontradas, 20 com vídeo e áudio confirmados e 2 inconclusivas. São 23 entradas por categoria para 20 URLs distintas. Foram confirmados 17 feeds diretos OTTera; três canais usam outras entradas verificadas. Os testes foram realizados com FFmpeg usando a identificação HTTP do VLC, **não com o aplicativo VLC nem com uma TV SS IPTV**. A conexão residencial brasileira permanece não verificada.
+
+Substitua a lista antiga por `lista_confirmada.m3u` e recarregue a playlist no aplicativo. Se continuar sem tocar, teste um canal no VLC e envie o nome do canal e as mensagens de erro (Ferramentas → Mensagens, nível 2), além do `relatorio.json` gerado pelo `rodar_no_brasil.bat`. Não publique URLs de sessão ou dados pessoais nos logs.
+
+As atualizações a cada 6 horas, categorias, logos, estado anterior e regra de seis falhas consecutivas foram mantidos. Falhas de rede/região continuam inconclusivas e não aumentam o contador.
+
 # Runtime ao vivo — M3U para SS IPTV
 
 Projeto para coletar os **canais ao vivo disponíveis no catálogo brasileiro da Runtime**, verificar vídeo e atualizar a playlist no GitHub a cada seis horas. Python 3.10+ sem pacotes pip; FFmpeg para confirmar a decodificação de vídeo.

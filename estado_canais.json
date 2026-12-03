@@ -17,22 +17,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793677+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4169464,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4212704,
       "video_decodificado": true,
-      "origem": "https://www.olhosnatv.com.br/2018/05/record-news.html",
+      "feed_direto": "https://rnw-rn-rewrite-source.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8",
+      "quadros": 90,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2018/05/record-news.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098442+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431",
+    "ultimo_encontro": "2026-12-03T17:03:26.880064+00:00",
+    "url": "https://rnw-rn-rewrite-source.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098442+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880064+00:00"
   },
   "13921": {
     "id": "13921",
@@ -51,22 +59,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793708+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4198228,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4223420,
       "video_decodificado": true,
-      "origem": "entrada_publica_ottera",
+      "feed_direto": "https://mul-cdmx.otteravision.com/mul/cdmx/cdmx_720.m3u8",
+      "quadros": 90,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "entrada_publica_ottera",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098453+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6405",
+    "ultimo_encontro": "2026-12-03T17:03:26.880089+00:00",
+    "url": "https://mul-cdmx.otteravision.com/mul/cdmx/cdmx_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098453+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880089+00:00"
   },
   "16047": {
     "id": "16047",
@@ -87,22 +103,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793717+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 3490220,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 3488152,
       "video_decodificado": true,
+      "feed_direto": "",
+      "quadros": 90,
+      "audio_confirmado": true,
       "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html_player_url",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098460+00:00",
+    "ultimo_encontro": "2026-12-03T17:03:26.880098+00:00",
     "url": "https://amg00627-banijay-amg00627c9-plex-us-1999.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-plexus/playlist.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098460+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880098+00:00"
   },
   "6814": {
     "id": "6814",
@@ -120,22 +144,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793724+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4267036,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4482860,
       "video_decodificado": true,
-      "origem": "entrada_publica_ottera",
+      "feed_direto": "https://run-runfl.otteravision.com/run/runfl/runfl_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "entrada_publica_ottera",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098465+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6118",
+    "ultimo_encontro": "2026-12-03T17:03:26.880106+00:00",
+    "url": "https://run-runfl.otteravision.com/run/runfl/runfl_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098465+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880106+00:00"
   },
   "6800": {
     "id": "6800",
@@ -155,22 +187,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793729+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4347312,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4276436,
       "video_decodificado": true,
-      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html",
+      "feed_direto": "https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098471+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865",
+    "ultimo_encontro": "2026-12-03T17:03:26.880113+00:00",
+    "url": "https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098471+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880113+00:00"
   },
   "12971": {
     "id": "12971",
@@ -192,7 +232,7 @@
       "status": "inconclusivo",
       "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)"
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098475+00:00"
+    "ultimo_encontro": "2026-12-03T17:03:26.880120+00:00"
   },
   "13923": {
     "id": "13923",
@@ -210,22 +250,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793742+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4186760,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4237708,
       "video_decodificado": true,
-      "origem": "entrada_publica_ottera",
+      "feed_direto": "https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8",
+      "quadros": 90,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "entrada_publica_ottera",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098481+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6403",
+    "ultimo_encontro": "2026-12-03T17:03:26.880125+00:00",
+    "url": "https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098481+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880125+00:00"
   },
   "4675": {
     "id": "4675",
@@ -245,22 +293,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793748+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4276060,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4233948,
       "video_decodificado": true,
-      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-acao.html",
+      "feed_direto": "https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2019/04/runtime-acao.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098486+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552",
+    "ultimo_encontro": "2026-12-03T17:03:26.880131+00:00",
+    "url": "https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098486+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880131+00:00"
   },
   "2967": {
     "id": "2967",
@@ -280,22 +336,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793755+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4407660,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4073396,
       "video_decodificado": true,
-      "origem": "https://www.olhosnatv.com.br/2022/02/runtime.html",
+      "feed_direto": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2022/02/runtime.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098492+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153",
+    "ultimo_encontro": "2026-12-03T17:03:26.880137+00:00",
+    "url": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098492+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880137+00:00"
   },
   "4677": {
     "id": "4677",
@@ -315,22 +379,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793761+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4299560,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4251620,
       "video_decodificado": true,
-      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-comedia.html",
+      "feed_direto": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2019/04/runtime-comedia.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098497+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553",
+    "ultimo_encontro": "2026-12-03T17:03:26.880143+00:00",
+    "url": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098497+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880143+00:00"
   },
   "3484": {
     "id": "3484",
@@ -348,22 +420,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793767+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 2117632,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4232632,
       "video_decodificado": true,
+      "feed_direto": "",
+      "quadros": 72,
+      "audio_confirmado": true,
       "origem": "entrada_publica_ottera",
       "tentativas": [
         {
           "origem": "entrada_publica_ottera",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "entrada_publica_ottera_player_url",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098502+00:00",
+    "ultimo_encontro": "2026-12-03T17:03:26.880150+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6121",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098502+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880150+00:00"
   },
   "12048": {
     "id": "12048",
@@ -384,22 +464,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793773+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 3684048,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 3380616,
       "video_decodificado": true,
+      "feed_direto": "",
+      "quadros": 90,
+      "audio_confirmado": true,
       "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html_player_url",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098507+00:00",
+    "ultimo_encontro": "2026-12-03T17:03:26.880155+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098507+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880155+00:00"
   },
   "13919": {
     "id": "13919",
@@ -417,22 +505,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793778+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4308396,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4122840,
       "video_decodificado": true,
-      "origem": "entrada_publica_ottera",
+      "feed_direto": "https://mul-cea.otteravision.com/mul/cea/cea_720.m3u8",
+      "quadros": 90,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "entrada_publica_ottera",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098512+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6404",
+    "ultimo_encontro": "2026-12-03T17:03:26.880161+00:00",
+    "url": "https://mul-cea.otteravision.com/mul/cea/cea_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098512+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880161+00:00"
   },
   "20389": {
     "id": "20389",
@@ -450,22 +546,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793784+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4255004,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4264404,
       "video_decodificado": true,
-      "origem": "entrada_publica_ottera",
+      "feed_direto": "https://wbd-xat.otteravision.com/wbd/xat/xat_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "entrada_publica_ottera",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098517+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=14075",
+    "ultimo_encontro": "2026-12-03T17:03:26.880167+00:00",
+    "url": "https://wbd-xat.otteravision.com/wbd/xat/xat_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098517+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880167+00:00"
   },
   "6806": {
     "id": "6806",
@@ -485,22 +589,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793790+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4147656,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4337536,
       "video_decodificado": true,
-      "origem": "https://www.olhosnatv.com.br/2019/07/runtime-familia.html",
+      "feed_direto": "https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2019/07/runtime-familia.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098522+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589",
+    "ultimo_encontro": "2026-12-03T17:03:26.880172+00:00",
+    "url": "https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098522+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880172+00:00"
   },
   "6804": {
     "id": "6804",
@@ -520,22 +632,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793795+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4237144,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4275496,
       "video_decodificado": true,
-      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-romance.html",
+      "feed_direto": "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2019/04/runtime-romance.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098527+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866",
+    "ultimo_encontro": "2026-12-03T17:03:26.880178+00:00",
+    "url": "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098527+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880178+00:00"
   },
   "11807": {
     "id": "11807",
@@ -555,22 +675,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793800+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4152732,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4193152,
       "video_decodificado": true,
-      "origem": "https://www.olhosnatv.com.br/2020/12/toon-goggles-brasil.html",
+      "feed_direto": "https://tg-tg-br.otteravision.com/tg/tg_br/tg_br_720.m3u8",
+      "quadros": 90,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2020/12/toon-goggles-brasil.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098532+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=274",
+    "ultimo_encontro": "2026-12-03T17:03:26.880184+00:00",
+    "url": "https://tg-tg-br.otteravision.com/tg/tg_br/tg_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098532+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880184+00:00"
   },
   "14529": {
     "id": "14529",
@@ -593,7 +721,7 @@
       "status": "inconclusivo",
       "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)"
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098536+00:00"
+    "ultimo_encontro": "2026-12-03T17:03:26.880189+00:00"
   },
   "15611": {
     "id": "15611",
@@ -611,22 +739,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793811+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 3943112,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4115508,
       "video_decodificado": true,
-      "origem": "player_runtime",
+      "feed_direto": "https://azt-dep.otteravision.com/azt/dep/dep_720p_high.m3u8",
+      "quadros": 90,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "player_runtime",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098541+00:00",
-    "url": "https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12.5&id=823&device_type=desktop&platform=web&partner=internal&language=pt-br&max_bitrate=2500&preferred_bitrate=1500&getads=getads&custom_param_0=&custom_param_1=desktop&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=web&timestamp=1796317141&ip=172.215.218.48&override_expiration=1500&sign=A4FvfbUkg%2FP0fdftkAA%2F80sbxwRqpahJJ37FhqRSFpc%3D",
+    "ultimo_encontro": "2026-12-03T17:03:26.880195+00:00",
+    "url": "https://azt-dep.otteravision.com/azt/dep/dep_720p_high.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098541+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880195+00:00"
   },
   "3269": {
     "id": "3269",
@@ -644,22 +780,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793817+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4121336,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4218720,
       "video_decodificado": true,
-      "origem": "entrada_publica_ottera",
+      "feed_direto": "https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "entrada_publica_ottera",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098546+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2649",
+    "ultimo_encontro": "2026-12-03T17:03:26.880201+00:00",
+    "url": "https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098546+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880201+00:00"
   },
   "6802": {
     "id": "6802",
@@ -679,22 +823,30 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793824+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4263652,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4281136,
       "video_decodificado": true,
-      "origem": "https://www.olhosnatv.com.br/2019/04/runtime-crime.html",
+      "feed_direto": "https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "https://www.olhosnatv.com.br/2019/04/runtime-crime.html",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098551+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864",
+    "ultimo_encontro": "2026-12-03T17:03:26.880207+00:00",
+    "url": "https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098551+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880207+00:00"
   },
   "6581": {
     "id": "6581",
@@ -712,21 +864,29 @@
     "primeiro_encontro": "2026-12-03T16:38:29.793830+00:00",
     "ultimo_teste": {
       "status": "ativo",
-      "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 3968116,
+      "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+      "bytes": 4252372,
       "video_decodificado": true,
-      "origem": "entrada_publica_ottera",
+      "feed_direto": "https://run-rss.otteravision.com/run/rss/rss_720.m3u8",
+      "quadros": 75,
+      "audio_confirmado": true,
+      "origem": "feed_direto_do_canal",
       "tentativas": [
         {
           "origem": "entrada_publica_ottera",
           "status": "ativo",
           "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+        },
+        {
+          "origem": "feed_direto_do_canal",
+          "status": "ativo",
+          "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:59:03.098555+00:00",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6132",
+    "ultimo_encontro": "2026-12-03T17:03:26.880213+00:00",
+    "url": "https://run-rss.otteravision.com/run/rss/rss_720.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:59:03.098555+00:00"
+    "ultima_confirmacao_video": "2026-12-03T17:03:26.880213+00:00"
   }
 }

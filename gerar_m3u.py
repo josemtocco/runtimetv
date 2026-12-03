@@ -183,6 +183,21 @@ def hls_variants(text, base):
     return out
 
 
+def direct_feed(segment_urls):
+    """Endereço do próprio canal, obtido do caminho dos segmentos.
+
+    O intermediário de anúncios (stream.ads.ottera.tv/cl/…) expõe os mesmos
+    segmentos do canal. O feed direto é o manifesto irmão desses segmentos.
+    """
+    for u in segment_urls:
+        parts = urllib.parse.urlsplit(u)
+        m = re.match(r'^(.*/)([^/]+)/\d+/[^/]+\.(?:ts|m4s|mp4)$', parts.path)
+        if not m:
+            continue
+        return urllib.parse.urlunsplit((parts.scheme or 'https', parts.netloc, m.group(1) + m.group(2) + '.m3u8', '', ''))
+    return ''
+
+
 def check_stream(url, ffmpeg, height, workdir):
     try:
         data, actual = fetch(url)
@@ -232,7 +247,8 @@ def check_stream(url, ffmpeg, height, workdir):
                 return {'status': 'inativo', 'motivo': 'Segmentos recebidos mas vídeo não decodificou',
                         'detalhe': proc.stderr.decode('utf-8', 'replace')[-500:], 'bytes': len(payload)}
         return {'status': 'ativo', 'motivo': 'Manifesto + segmentos + quadro de vídeo decodificado',
-                'url': publish_url, 'bytes': len(payload), 'video_decodificado': True}
+                'url': publish_url, 'bytes': len(payload), 'video_decodificado': True,
+                'feed_direto': direct_feed(segment_urls)}
     except FetchError as e:
         uncertain = e.code in (0, 401, 403, 429, 451, 500, 502, 503, 504)
         return {'status': 'inconclusivo' if uncertain else 'inativo', 'motivo': str(e)}
@@ -240,6 +256,29 @@ def check_stream(url, ffmpeg, height, workdir):
         return {'status': 'inconclusivo', 'motivo': 'Timeout na decodificação'}
     except Exception as e:
         return {'status': 'inconclusivo', 'motivo': type(e).__name__ + ': ' + str(e)}
+
+
+def check_player(url, ffmpeg):
+    """Abre o HLS pela URL, como um player, confirmando vídeo E áudio."""
+    if not ffmpeg:
+        return {'status': 'inconclusivo', 'motivo': 'FFmpeg ausente: reprodução pela URL não testada'}
+    try:
+        command = [ffmpeg, '-hide_banner', '-nostdin', '-loglevel', 'error',
+                   '-rw_timeout', '15000000', '-user_agent', 'VLC/3.0.20 LibVLC/3.0.20',
+                   '-threads', '1', '-i', url, '-map', '0:v:0', '-map', '0:a:0',
+                   '-t', '3', '-threads', '1', '-f', 'null', '-', '-progress', 'pipe:1']
+        proc = subprocess.run(command, capture_output=True, timeout=55)
+        out = proc.stdout.decode('utf-8', 'replace')
+        frames = [int(x) for x in re.findall(r'frame=(\d+)', out)]
+        if proc.returncode == 0 and frames and max(frames) >= 2:
+            return {'status': 'ativo', 'motivo': 'HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados',
+                    'quadros': max(frames), 'audio_confirmado': True, 'url': url}
+        detail = proc.stderr.decode('utf-8', 'replace')[-800:]
+        return {'status': 'inconclusivo', 'motivo': 'Não confirmou vídeo e áudio pela URL', 'detalhe': detail}
+    except subprocess.TimeoutExpired:
+        return {'status': 'inconclusivo', 'motivo': 'Timeout ao abrir HLS pela URL'}
+    except Exception as e:
+        return {'status': 'inconclusivo', 'motivo': str(e)}
 
 
 def reconcile(old, found, results, country, complete=True, global_failure=False):
@@ -312,7 +351,7 @@ def main():
     country = args.pais.upper()
     stamp = datetime.now(timezone.utc).isoformat()
     report = {'data_utc': stamp, 'pais_catalogo': country, 'tipo': 'Canais ao vivo; não inclui filmes VOD',
-              'validacao': 'HLS, segmentos e quadro decodificado; não apenas HTTP 200', 'status_execucao': 'iniciando'}
+              'validacao': 'HLS, segmentos e abertura pela URL com User-Agent VLC, vídeo e áudio decodificados', 'status_execucao': 'iniciando'}
     try:
         old = read_json(ROOT / 'estado_canais.json', {})
         fallbacks = read_json(ROOT / 'fontes_alternativas.json', {})
@@ -358,7 +397,18 @@ def main():
                 r = check_stream(url, ffmpeg, args.altura, wd)
                 attempts.append({'origem': origin, 'status': r['status'], 'motivo': r['motivo']})
                 if r['status'] == 'ativo':
-                    return cid, {**r, 'origem': origin, 'tentativas': attempts}
+                    feed = r.get('feed_direto', '')
+                    if feed and urllib.parse.urlsplit(feed).hostname.endswith('.otteravision.com'):
+                        direct_result = check_stream(feed, ffmpeg, args.altura, wd)
+                        if direct_result['status'] == 'ativo':
+                            player = check_player(feed, ffmpeg)
+                            attempts.append({'origem': 'feed_direto_do_canal', 'status': player['status'], 'motivo': player['motivo']})
+                            if player['status'] == 'ativo':
+                                return cid, {**direct_result, **player, 'origem': 'feed_direto_do_canal', 'tentativas': attempts}
+                    player = check_player(r['url'], ffmpeg)
+                    attempts.append({'origem': origin + '_player_url', 'status': player['status'], 'motivo': player['motivo']})
+                    if player['status'] == 'ativo':
+                        return cid, {**r, **player, 'origem': origin, 'tentativas': attempts}
             if attempts:
                 status = 'inconclusivo' if problem or any(a['status']=='inconclusivo' for a in attempts) else 'inativo'
                 return cid, {'status': status, 'motivo': problem or 'Todas as URLs falharam', 'tentativas': attempts}

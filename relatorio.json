@@ -1,5 +1,5 @@
 {
-  "data_utc": "2026-12-03T16:58:18.523655+00:00",
+  "data_utc": "2026-12-03T16:58:54.389552+00:00",
   "pais_catalogo": "BR",
   "tipo": "Canais ao vivo; não inclui filmes VOD",
   "validacao": "HLS, segmentos e quadro decodificado; não apenas HTTP 200",
@@ -83,7 +83,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4165704,
+        "bytes": 4169464,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2018/05/record-news.html",
         "tentativas": [
@@ -112,7 +112,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4234512,
+        "bytes": 4198228,
         "video_decodificado": true,
         "origem": "entrada_publica_ottera",
         "tentativas": [
@@ -143,7 +143,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 3666376,
+        "bytes": 3490220,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html",
         "tentativas": [
@@ -171,7 +171,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4136752,
+        "bytes": 4267036,
         "video_decodificado": true,
         "origem": "entrada_publica_ottera",
         "tentativas": [
@@ -201,7 +201,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4075840,
+        "bytes": 4347312,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html",
         "tentativas": [
@@ -249,7 +249,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4472332,
+        "bytes": 4186760,
         "video_decodificado": true,
         "origem": "entrada_publica_ottera",
         "tentativas": [
@@ -279,7 +279,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4478160,
+        "bytes": 4276060,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2019/04/runtime-acao.html",
         "tentativas": [
@@ -309,7 +309,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 3912468,
+        "bytes": 4407660,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2022/02/runtime.html",
         "tentativas": [
@@ -339,7 +339,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4196536,
+        "bytes": 4299560,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2019/04/runtime-comedia.html",
         "tentativas": [
@@ -367,7 +367,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4255944,
+        "bytes": 2117632,
         "video_decodificado": true,
         "origem": "entrada_publica_ottera",
         "tentativas": [
@@ -398,7 +398,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 3497176,
+        "bytes": 3684048,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html",
         "tentativas": [
@@ -426,7 +426,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4179804,
+        "bytes": 4308396,
         "video_decodificado": true,
         "origem": "entrada_publica_ottera",
         "tentativas": [
@@ -454,7 +454,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4213080,
+        "bytes": 4255004,
         "video_decodificado": true,
         "origem": "entrada_publica_ottera",
         "tentativas": [
@@ -484,7 +484,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4375888,
+        "bytes": 4147656,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2019/07/runtime-familia.html",
         "tentativas": [
@@ -514,7 +514,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4235264,
+        "bytes": 4237144,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2019/04/runtime-romance.html",
         "tentativas": [
@@ -544,7 +544,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4179992,
+        "bytes": 4152732,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2020/12/toon-goggles-brasil.html",
         "tentativas": [
@@ -593,7 +593,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4077156,
+        "bytes": 3943112,
         "video_decodificado": true,
         "origem": "player_runtime",
         "tentativas": [
@@ -621,7 +621,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4101220,
+        "bytes": 4121336,
         "video_decodificado": true,
         "origem": "entrada_publica_ottera",
         "tentativas": [
@@ -651,7 +651,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 4290348,
+        "bytes": 4263652,
         "video_decodificado": true,
         "origem": "https://www.olhosnatv.com.br/2019/04/runtime-crime.html",
         "tentativas": [
@@ -679,7 +679,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-        "bytes": 3932396,
+        "bytes": 3968116,
         "video_decodificado": true,
         "origem": "entrada_publica_ottera",
         "tentativas": [

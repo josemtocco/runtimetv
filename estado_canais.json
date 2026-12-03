@@ -18,7 +18,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4165704,
+      "bytes": 4169464,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2018/05/record-news.html",
       "tentativas": [
@@ -29,10 +29,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668284+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098442+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668284+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098442+00:00"
   },
   "13921": {
     "id": "13921",
@@ -52,7 +52,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4234512,
+      "bytes": 4198228,
       "video_decodificado": true,
       "origem": "entrada_publica_ottera",
       "tentativas": [
@@ -63,10 +63,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668291+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098453+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6405",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668291+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098453+00:00"
   },
   "16047": {
     "id": "16047",
@@ -88,7 +88,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 3666376,
+      "bytes": 3490220,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html",
       "tentativas": [
@@ -99,10 +99,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668297+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098460+00:00",
     "url": "https://amg00627-banijay-amg00627c9-plex-us-1999.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-plexus/playlist.m3u8",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668297+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098460+00:00"
   },
   "6814": {
     "id": "6814",
@@ -121,7 +121,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4136752,
+      "bytes": 4267036,
       "video_decodificado": true,
       "origem": "entrada_publica_ottera",
       "tentativas": [
@@ -132,10 +132,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668301+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098465+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6118",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668301+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098465+00:00"
   },
   "6800": {
     "id": "6800",
@@ -156,7 +156,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4075840,
+      "bytes": 4347312,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html",
       "tentativas": [
@@ -167,10 +167,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668306+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098471+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668306+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098471+00:00"
   },
   "12971": {
     "id": "12971",
@@ -192,7 +192,7 @@
       "status": "inconclusivo",
       "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)"
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668309+00:00"
+    "ultimo_encontro": "2026-12-03T16:59:03.098475+00:00"
   },
   "13923": {
     "id": "13923",
@@ -211,7 +211,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4472332,
+      "bytes": 4186760,
       "video_decodificado": true,
       "origem": "entrada_publica_ottera",
       "tentativas": [
@@ -222,10 +222,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668313+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098481+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6403",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668313+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098481+00:00"
   },
   "4675": {
     "id": "4675",
@@ -246,7 +246,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4478160,
+      "bytes": 4276060,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2019/04/runtime-acao.html",
       "tentativas": [
@@ -257,10 +257,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668317+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098486+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668317+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098486+00:00"
   },
   "2967": {
     "id": "2967",
@@ -281,7 +281,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 3912468,
+      "bytes": 4407660,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2022/02/runtime.html",
       "tentativas": [
@@ -292,10 +292,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668321+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098492+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668321+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098492+00:00"
   },
   "4677": {
     "id": "4677",
@@ -316,7 +316,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4196536,
+      "bytes": 4299560,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2019/04/runtime-comedia.html",
       "tentativas": [
@@ -327,10 +327,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668325+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098497+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668325+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098497+00:00"
   },
   "3484": {
     "id": "3484",
@@ -349,7 +349,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4255944,
+      "bytes": 2117632,
       "video_decodificado": true,
       "origem": "entrada_publica_ottera",
       "tentativas": [
@@ -360,10 +360,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668328+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098502+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6121",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668328+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098502+00:00"
   },
   "12048": {
     "id": "12048",
@@ -385,7 +385,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 3497176,
+      "bytes": 3684048,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html",
       "tentativas": [
@@ -396,10 +396,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668332+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098507+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668332+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098507+00:00"
   },
   "13919": {
     "id": "13919",
@@ -418,7 +418,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4179804,
+      "bytes": 4308396,
       "video_decodificado": true,
       "origem": "entrada_publica_ottera",
       "tentativas": [
@@ -429,10 +429,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668336+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098512+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6404",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668336+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098512+00:00"
   },
   "20389": {
     "id": "20389",
@@ -451,7 +451,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4213080,
+      "bytes": 4255004,
       "video_decodificado": true,
       "origem": "entrada_publica_ottera",
       "tentativas": [
@@ -462,10 +462,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668340+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098517+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=14075",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668340+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098517+00:00"
   },
   "6806": {
     "id": "6806",
@@ -486,7 +486,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4375888,
+      "bytes": 4147656,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2019/07/runtime-familia.html",
       "tentativas": [
@@ -497,10 +497,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668344+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098522+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668344+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098522+00:00"
   },
   "6804": {
     "id": "6804",
@@ -521,7 +521,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4235264,
+      "bytes": 4237144,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2019/04/runtime-romance.html",
       "tentativas": [
@@ -532,10 +532,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668347+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098527+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668347+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098527+00:00"
   },
   "11807": {
     "id": "11807",
@@ -556,7 +556,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4179992,
+      "bytes": 4152732,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2020/12/toon-goggles-brasil.html",
       "tentativas": [
@@ -567,10 +567,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668351+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098532+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=274",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668351+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098532+00:00"
   },
   "14529": {
     "id": "14529",
@@ -593,7 +593,7 @@
       "status": "inconclusivo",
       "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)"
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668354+00:00"
+    "ultimo_encontro": "2026-12-03T16:59:03.098536+00:00"
   },
   "15611": {
     "id": "15611",
@@ -612,7 +612,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4077156,
+      "bytes": 3943112,
       "video_decodificado": true,
       "origem": "player_runtime",
       "tentativas": [
@@ -623,10 +623,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668358+00:00",
-    "url": "https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12.5&id=823&device_type=desktop&platform=web&partner=internal&language=pt-br&max_bitrate=2500&preferred_bitrate=1500&getads=getads&custom_param_0=&custom_param_1=desktop&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=web&timestamp=1796317103&ip=20.29.31.211&override_expiration=1500&sign=LZrV5tGRlrzHF1HkOZQu%2FckewmddYRZNc6giamU%2FXZQ%3D",
+    "ultimo_encontro": "2026-12-03T16:59:03.098541+00:00",
+    "url": "https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12.5&id=823&device_type=desktop&platform=web&partner=internal&language=pt-br&max_bitrate=2500&preferred_bitrate=1500&getads=getads&custom_param_0=&custom_param_1=desktop&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=web&timestamp=1796317141&ip=172.215.218.48&override_expiration=1500&sign=A4FvfbUkg%2FP0fdftkAA%2F80sbxwRqpahJJ37FhqRSFpc%3D",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668358+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098541+00:00"
   },
   "3269": {
     "id": "3269",
@@ -645,7 +645,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4101220,
+      "bytes": 4121336,
       "video_decodificado": true,
       "origem": "entrada_publica_ottera",
       "tentativas": [
@@ -656,10 +656,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668362+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098546+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2649",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668362+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098546+00:00"
   },
   "6802": {
     "id": "6802",
@@ -680,7 +680,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 4290348,
+      "bytes": 4263652,
       "video_decodificado": true,
       "origem": "https://www.olhosnatv.com.br/2019/04/runtime-crime.html",
       "tentativas": [
@@ -691,10 +691,10 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668366+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098551+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668366+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098551+00:00"
   },
   "6581": {
     "id": "6581",
@@ -713,7 +713,7 @@
     "ultimo_teste": {
       "status": "ativo",
       "motivo": "Manifesto + segmentos + quadro de vídeo decodificado",
-      "bytes": 3932396,
+      "bytes": 3968116,
       "video_decodificado": true,
       "origem": "entrada_publica_ottera",
       "tentativas": [
@@ -724,9 +724,9 @@
         }
       ]
     },
-    "ultimo_encontro": "2026-12-03T16:58:24.668369+00:00",
+    "ultimo_encontro": "2026-12-03T16:59:03.098555+00:00",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6132",
     "publicado": true,
-    "ultima_confirmacao_video": "2026-12-03T16:58:24.668369+00:00"
+    "ultima_confirmacao_video": "2026-12-03T16:59:03.098555+00:00"
   }
 }

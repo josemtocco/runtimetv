@@ -19,15 +19,9 @@ https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8
 #EXTINF:-1 tvg-id="runtime.15611" tvg-name="Nitro" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/Hnl6MS4-zTgHgX87Dr_Dbv7Qdjoq2dYBqxMxTvgKIko.jpg" group-title="Deportes",Nitro
 #EXTGRP:Deportes
 https://azt-dep.otteravision.com/azt/dep/dep_720p_high.m3u8
-#EXTINF:-1 tvg-id="runtime.12048" tvg-name="Moviesphere Brazil" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg" group-title="Drama",Moviesphere Brazil
-#EXTGRP:Drama
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
 #EXTINF:-1 tvg-id="runtime.13921" tvg-name="Canal 6 CDMX" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/iLulYrBX1GWzxXXlZ4Mr1e5qi8qXgkmd0FqEK01LHdo.jpg" group-title="Entertainment",Canal 6 CDMX
 #EXTGRP:Entertainment
 https://mul-cdmx.otteravision.com/mul/cdmx/cdmx_720.m3u8
-#EXTINF:-1 tvg-id="runtime.16047" tvg-name="Masterchef Brazil" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_masterchefbrasil_logo_1920x1080_-_suraj_s.jpg" group-title="Entertainment",Masterchef Brazil
-#EXTGRP:Entertainment
-https://amg00627-banijay-amg00627c9-plex-us-1999.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-plexus/playlist.m3u8
 #EXTINF:-1 tvg-id="runtime.13921" tvg-name="Canal 6 CDMX" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/iLulYrBX1GWzxXXlZ4Mr1e5qi8qXgkmd0FqEK01LHdo.jpg" group-title="Familia",Canal 6 CDMX
 #EXTGRP:Familia
 https://mul-cdmx.otteravision.com/mul/cdmx/cdmx_720.m3u8
@@ -49,9 +43,6 @@ https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8
 #EXTINF:-1 tvg-id="runtime.11708" tvg-name="Record News" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/record_news_thumbnail.png" group-title="News",Record News
 #EXTGRP:News
 https://rnw-rn-rewrite-source.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
-#EXTINF:-1 tvg-id="runtime.12048" tvg-name="Moviesphere Brazil" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg" group-title="Romance",Moviesphere Brazil
-#EXTGRP:Romance
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
 #EXTINF:-1 tvg-id="runtime.6804" tvg-name="Runtime Romance" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg" group-title="Romance",Runtime Romance
 #EXTGRP:Romance
 https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8
@@ -64,9 +55,6 @@ https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8
 #EXTINF:-1 tvg-id="runtime.6581" tvg-name="Runtime Series" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg" group-title="Runtime Spain",Runtime Series
 #EXTGRP:Runtime Spain
 https://run-rss.otteravision.com/run/rss/rss_720.m3u8
-#EXTINF:-1 tvg-id="runtime.16047" tvg-name="Masterchef Brazil" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_masterchefbrasil_logo_1920x1080_-_suraj_s.jpg" group-title="Television",Masterchef Brazil
-#EXTGRP:Television
-https://amg00627-banijay-amg00627c9-plex-us-1999.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-plexus/playlist.m3u8
 #EXTINF:-1 tvg-id="runtime.6800" tvg-name="CinEspanto" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_cinespanto_16x9_1.jpg" group-title="Thriller",CinEspanto
 #EXTGRP:Thriller
 https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8

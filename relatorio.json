@@ -1,5 +1,5 @@
 {
-  "data_utc": "2026-12-03T17:03:05.661178+00:00",
+  "data_utc": "2026-12-03T17:10:48.394753+00:00",
   "pais_catalogo": "BR",
   "tipo": "Canais ao vivo; não inclui filmes VOD",
   "validacao": "HLS, segmentos e abertura pela URL com User-Agent VLC, vídeo e áudio decodificados",
@@ -56,13 +56,13 @@
   ],
   "encontrados": 22,
   "testes": {
-    "ativo": 20,
+    "ativo": 18,
     "inativo": 0,
-    "inconclusivo": 2
+    "inconclusivo": 4
   },
   "canais_na_lista": 20,
   "entradas_m3u": 23,
-  "entradas_confirmadas": 23,
+  "entradas_confirmadas": 19,
   "novos_publicados": [],
   "removidos_apos_6_falhas": [],
   "contadores_congelados_por_falha_global": false,
@@ -83,7 +83,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4212704,
+        "bytes": 4142392,
         "video_decodificado": true,
         "feed_direto": "https://rnw-rn-rewrite-source.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8",
         "quadros": 90,
@@ -120,7 +120,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4223420,
+        "bytes": 4173788,
         "video_decodificado": true,
         "feed_direto": "https://mul-cdmx.otteravision.com/mul/cdmx/cdmx_720.m3u8",
         "quadros": 90,
@@ -157,14 +157,8 @@
         "BR"
       ],
       "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 3488152,
-        "video_decodificado": true,
-        "feed_direto": "",
-        "quadros": 90,
-        "audio_confirmado": true,
-        "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html",
+        "status": "inconclusivo",
+        "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)",
         "tentativas": [
           {
             "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html",
@@ -173,8 +167,8 @@
           },
           {
             "origem": "https://www.olhosnatv.com.br/2024/01/masterchef-brasil.html_player_url",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+            "status": "inconclusivo",
+            "motivo": "Não confirmou vídeo e áudio pela URL"
           }
         ]
       },
@@ -195,7 +189,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4482860,
+        "bytes": 4149160,
         "video_decodificado": true,
         "feed_direto": "https://run-runfl.otteravision.com/run/runfl/runfl_720.m3u8",
         "quadros": 75,
@@ -233,7 +227,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4276436,
+        "bytes": 4157056,
         "video_decodificado": true,
         "feed_direto": "https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8",
         "quadros": 75,
@@ -289,7 +283,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4237708,
+        "bytes": 4170216,
         "video_decodificado": true,
         "feed_direto": "https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8",
         "quadros": 90,
@@ -327,7 +321,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4233948,
+        "bytes": 4268352,
         "video_decodificado": true,
         "feed_direto": "https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8",
         "quadros": 75,
@@ -365,7 +359,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4073396,
+        "bytes": 3775228,
         "video_decodificado": true,
         "feed_direto": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8",
         "quadros": 75,
@@ -403,7 +397,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4251620,
+        "bytes": 4182060,
         "video_decodificado": true,
         "feed_direto": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8",
         "quadros": 75,
@@ -439,7 +433,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4232632,
+        "bytes": 4125096,
         "video_decodificado": true,
         "feed_direto": "",
         "quadros": 72,
@@ -476,14 +470,8 @@
         "BR"
       ],
       "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 3380616,
-        "video_decodificado": true,
-        "feed_direto": "",
-        "quadros": 90,
-        "audio_confirmado": true,
-        "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html",
+        "status": "inconclusivo",
+        "motivo": "Player recusou acesso; possível região/permissão (não é falha do canal)",
         "tentativas": [
           {
             "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html",
@@ -492,8 +480,8 @@
           },
           {
             "origem": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html_player_url",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+            "status": "inconclusivo",
+            "motivo": "Não confirmou vídeo e áudio pela URL"
           }
         ]
       },
@@ -514,7 +502,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4122840,
+        "bytes": 4197476,
         "video_decodificado": true,
         "feed_direto": "https://mul-cea.otteravision.com/mul/cea/cea_720.m3u8",
         "quadros": 90,
@@ -550,7 +538,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4264404,
+        "bytes": 4160440,
         "video_decodificado": true,
         "feed_direto": "https://wbd-xat.otteravision.com/wbd/xat/xat_720.m3u8",
         "quadros": 75,
@@ -588,7 +576,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4337536,
+        "bytes": 4241656,
         "video_decodificado": true,
         "feed_direto": "https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8",
         "quadros": 75,
@@ -626,7 +614,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4275496,
+        "bytes": 4189580,
         "video_decodificado": true,
         "feed_direto": "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8",
         "quadros": 75,
@@ -664,7 +652,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4193152,
+        "bytes": 4088248,
         "video_decodificado": true,
         "feed_direto": "https://tg-tg-br.otteravision.com/tg/tg_br/tg_br_720.m3u8",
         "quadros": 90,
@@ -721,7 +709,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4115508,
+        "bytes": 4128668,
         "video_decodificado": true,
         "feed_direto": "https://azt-dep.otteravision.com/azt/dep/dep_720p_high.m3u8",
         "quadros": 90,
@@ -757,7 +745,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4218720,
+        "bytes": 4494328,
         "video_decodificado": true,
         "feed_direto": "https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8",
         "quadros": 75,
@@ -795,7 +783,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4281136,
+        "bytes": 4103288,
         "video_decodificado": true,
         "feed_direto": "https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8",
         "quadros": 75,
@@ -831,7 +819,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4252372,
+        "bytes": 4458044,
         "video_decodificado": true,
         "feed_direto": "https://run-rss.otteravision.com/run/rss/rss_720.m3u8",
         "quadros": 75,

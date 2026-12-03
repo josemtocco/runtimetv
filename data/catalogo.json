@@ -1,5 +1,206 @@
 {
-  "channels": {},
-  "misses": {},
-  "last_success": null
+  "channels": {
+    "4676": {
+      "id": "4676",
+      "name": "Runtime Ação",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6128&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_action_bg.jpg",
+      "category": "Ação",
+      "network_id": "6128"
+    },
+    "6803": {
+      "id": "6803",
+      "name": "Runtime Crime",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=4864&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_crime_16x9_1.jpg",
+      "category": "Crime",
+      "network_id": "4864"
+    },
+    "6807": {
+      "id": "6807",
+      "name": "Runtime Familia",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=5589&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9_3_0.jpg",
+      "category": "Família",
+      "network_id": "5589"
+    },
+    "3485": {
+      "id": "3485",
+      "name": "Runtime",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6121&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=en&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_en_1920x1080.jpg",
+      "category": "Runtime",
+      "network_id": "6121"
+    },
+    "12049": {
+      "id": "12049",
+      "name": "Moviesphere Brazil",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6178&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg",
+      "category": "Drama",
+      "network_id": "6178"
+    },
+    "12972": {
+      "id": "12972",
+      "name": "Tratamento de Choque",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-tratamentodechoque-runtimelatam/playlist.m3u8",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/c5320c0e-angermanagement_runtime_channeltitle_1920x1080.jpg",
+      "category": "Comédia",
+      "network_id": ""
+    },
+    "13920": {
+      "id": "13920",
+      "name": "C4 en Alerta",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6404&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=en&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/psl9-8liWInQ54YdieWyOXhQqJTJ3BSwQN2WKhTA4sc.jpg",
+      "category": "News",
+      "network_id": "6404"
+    },
+    "15612": {
+      "id": "15612",
+      "name": "Nitro",
+      "url": "https://api-ott-azteca-azt.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12.5&id=823&language=pt-br&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/Hnl6MS4-zTgHgX87Dr_Dbv7Qdjoq2dYBqxMxTvgKIko.jpg",
+      "category": "Deportes",
+      "network_id": ""
+    },
+    "20390": {
+      "id": "20390",
+      "name": "Xataka",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=14075&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=es&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/LNKEeanyFUfndPOSDNDss7F3vyt9gsrHTQVAYw3K8_Q.jpg",
+      "category": "High-Tech",
+      "network_id": "14075"
+    },
+    "3270": {
+      "id": "3270",
+      "name": "Runtime Español",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=2649&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=es&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_ush_1920x1080_1.jpg",
+      "category": "Runtime",
+      "network_id": "2649"
+    },
+    "11808": {
+      "id": "11808",
+      "name": "Toon Goggles em português",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=5442&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/uLDVczoJETxKCu1UvzcUeCk5yNN8c-Dm2UuMf7ybPQw.jpg",
+      "category": "Animação",
+      "network_id": "5442"
+    },
+    "13924": {
+      "id": "13924",
+      "name": "Milenio Televisión",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6403&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=es&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/QeC3XCHvkfJ5r1cyhW_5wyQ0Hs28MqxgN0gK712Mrug.jpg",
+      "category": "News",
+      "network_id": "6403"
+    },
+    "16048": {
+      "id": "16048",
+      "name": "Masterchef Brazil",
+      "url": "https://amg00627-amg00627c9-runtime-latam-2613.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-runtimelatam/playlist.m3u8?ip=3.41.210.71&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&dnt=0&app_bundle=com.ammo.runtime.tv.html5&app_name=Runtime&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&content_episode=&content_season=&content_livestream=1&content_producer_name=REPLACEME&channel_name=run&network_name=&did=32e9e1d6b192f4c637966827c0ac3889&us_privacy=1NNN&gdpr_consent=0&gdpr=0&lmt=0&device_make=tablet&device_model=&coppa=REPLACEME",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_masterchefbrasil_logo_1920x1080_-_suraj_s.jpg",
+      "category": "Entertainment",
+      "network_id": ""
+    },
+    "6815": {
+      "id": "6815",
+      "name": "Runtime Familia",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6118&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=es&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9.jpg",
+      "category": "Familia",
+      "network_id": "6118"
+    },
+    "4678": {
+      "id": "4678",
+      "name": "Runtime Comédia",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=2553&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/br_comedy_bg.jpg",
+      "category": "Comédia",
+      "network_id": "2553"
+    },
+    "6801": {
+      "id": "6801",
+      "name": "CinEspanto",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=4865&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_cinespanto_16x9_1.jpg",
+      "category": "Thriller",
+      "network_id": "4865"
+    },
+    "6805": {
+      "id": "6805",
+      "name": "Runtime Romance",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6133&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg",
+      "category": "Romance",
+      "network_id": "6133"
+    },
+    "6582": {
+      "id": "6582",
+      "name": "Runtime Series",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6132&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=es&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
+      "category": "Runtime Spain",
+      "network_id": "6132"
+    },
+    "11709": {
+      "id": "11709",
+      "name": "Record News",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=5431&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/record_news_thumbnail.png",
+      "category": "News",
+      "network_id": "5431"
+    },
+    "2968": {
+      "id": "2968",
+      "name": "Runtime",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=2153&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=pt-br&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
+      "category": "Brazil",
+      "network_id": "2153"
+    },
+    "13922": {
+      "id": "13922",
+      "name": "Canal 6 CDMX",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6405&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=pt-br&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=pt-br&preferred_language=EN&gdpr=0&custom_12=0&custom_15=pt-br&custom_16=EN&custom_17=es&country=us&country_region=virginia&postal_code=20149&gender=not_specified&yob=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/iLulYrBX1GWzxXXlZ4Mr1e5qi8qXgkmd0FqEK01LHdo.jpg",
+      "category": "Familia",
+      "network_id": "6405"
+    },
+    "14530": {
+      "id": "14530",
+      "name": "TV ZYN",
+      "url": "https://amg01391-sbtinfast-amg01391c2-runtime-latam-1337.playouts.now.amagi.tv/playlist/amg01391-addigital-tvzyn-runtimelatam/playlist.m3u8?ip=3.41.210.71&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&dnt=0&app_bundle=com.ammo.runtime.tv.html5&app_name=Runtime&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&content_episode=&content_season=&content_livestream=1&content_producer_name=REPLACEME&channel_name=run&network_name=&did=32e9e1d6b192f4c637966827c0ac3889&us_privacy=1NNN&gdpr_consent=0&gdpr=0&schain=REPLACEME&lmt=0&device_make=tablet&device_model=",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/tv_zyn_thumbnail.jpg",
+      "category": "Entertainment",
+      "network_id": ""
+    }
+  },
+  "misses": {
+    "4676": 0,
+    "6803": 0,
+    "6807": 0,
+    "3485": 0,
+    "12049": 0,
+    "12972": 0,
+    "13920": 0,
+    "15612": 0,
+    "20390": 0,
+    "3270": 0,
+    "11808": 0,
+    "13924": 0,
+    "16048": 0,
+    "6815": 0,
+    "4678": 0,
+    "6801": 0,
+    "6805": 0,
+    "6582": 0,
+    "11709": 0,
+    "2968": 0,
+    "13922": 0,
+    "14530": 0
+  },
+  "last_success": "2026-12-03T16:16:18Z",
+  "last_found_count": 22
 }

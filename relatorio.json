@@ -1,5 +1,5 @@
 {
-  "data_utc": "2026-12-06T07:46:44.927781+00:00",
+  "data_utc": "2026-12-06T20:41:38.522176+00:00",
   "pais_catalogo": "BR",
   "tipo": "Canais ao vivo; não inclui filmes VOD",
   "validacao": "HLS, segmentos e abertura pela URL com User-Agent VLC, vídeo e áudio decodificados",
@@ -83,7 +83,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4142768,
+        "bytes": 4463684,
         "video_decodificado": true,
         "feed_direto": "https://rnw-rn-rewrite-source.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8",
         "quadros": 90,
@@ -120,7 +120,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4260644,
+        "bytes": 4180556,
         "video_decodificado": true,
         "feed_direto": "https://mul-cdmx.otteravision.com/mul/cdmx/cdmx_720.m3u8",
         "quadros": 90,
@@ -189,7 +189,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4036172,
+        "bytes": 4026020,
         "video_decodificado": true,
         "feed_direto": "https://run-runfl.otteravision.com/run/runfl/runfl_720.m3u8",
         "quadros": 75,
@@ -227,7 +227,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4158748,
+        "bytes": 3966800,
         "video_decodificado": true,
         "feed_direto": "https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8",
         "quadros": 75,
@@ -283,7 +283,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4150664,
+        "bytes": 4074900,
         "video_decodificado": true,
         "feed_direto": "https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8",
         "quadros": 90,
@@ -321,7 +321,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4088436,
+        "bytes": 3973756,
         "video_decodificado": true,
         "feed_direto": "https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8",
         "quadros": 75,
@@ -359,7 +359,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4141828,
+        "bytes": 4245792,
         "video_decodificado": true,
         "feed_direto": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8",
         "quadros": 75,
@@ -397,7 +397,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4291288,
+        "bytes": 4272864,
         "video_decodificado": true,
         "feed_direto": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8",
         "quadros": 75,
@@ -433,7 +433,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4336032,
+        "bytes": 4128480,
         "video_decodificado": true,
         "feed_direto": "",
         "quadros": 72,
@@ -502,7 +502,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4052152,
+        "bytes": 4193152,
         "video_decodificado": true,
         "feed_direto": "https://mul-cea.otteravision.com/mul/cea/cea_720.m3u8",
         "quadros": 90,
@@ -538,7 +538,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4227180,
+        "bytes": 3998572,
         "video_decodificado": true,
         "feed_direto": "https://wbd-xat.otteravision.com/wbd/xat/xat_720.m3u8",
         "quadros": 75,
@@ -576,7 +576,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4210072,
+        "bytes": 4112688,
         "video_decodificado": true,
         "feed_direto": "https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8",
         "quadros": 75,
@@ -614,7 +614,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4305576,
+        "bytes": 4227932,
         "video_decodificado": true,
         "feed_direto": "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8",
         "quadros": 75,
@@ -652,7 +652,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4142392,
+        "bytes": 4163636,
         "video_decodificado": true,
         "feed_direto": "https://tg-tg-br.otteravision.com/tg/tg_br/tg_br_720.m3u8",
         "quadros": 90,
@@ -709,7 +709,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4105920,
+        "bytes": 4369308,
         "video_decodificado": true,
         "feed_direto": "https://azt-dep.otteravision.com/azt/dep/dep_720p_high.m3u8",
         "quadros": 90,
@@ -745,7 +745,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4247860,
+        "bytes": 4094264,
         "video_decodificado": true,
         "feed_direto": "https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8",
         "quadros": 75,
@@ -783,7 +783,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4206688,
+        "bytes": 4159312,
         "video_decodificado": true,
         "feed_direto": "https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8",
         "quadros": 75,
@@ -819,7 +819,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4083736,
+        "bytes": 4052528,
         "video_decodificado": true,
         "feed_direto": "https://run-rss.otteravision.com/run/rss/rss_720.m3u8",
         "quadros": 75,

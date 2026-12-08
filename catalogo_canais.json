@@ -93,20 +93,6 @@
     "idioma": "es",
     "paises_permitidos": []
   },
-  "4675": {
-    "id": "4675",
-    "video_id": "4676",
-    "nome": "Runtime Ação",
-    "categorias": [
-      "Ação"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_action_bg.jpg",
-    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-acao",
-    "idioma": "pt-br",
-    "paises_permitidos": [
-      "BR"
-    ]
-  },
   "2967": {
     "id": "2967",
     "video_id": "2968",
@@ -116,6 +102,32 @@
     ],
     "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
     "pagina": "https://www.runtime.tv/pt-br/linear/runtime",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "3484": {
+    "id": "3484",
+    "video_id": "3485",
+    "nome": "Runtime",
+    "categorias": [
+      "Runtime"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_en_1920x1080.jpg",
+    "pagina": "https://www.runtime.tv/linear/runtime-7",
+    "idioma": "en",
+    "paises_permitidos": []
+  },
+  "4675": {
+    "id": "4675",
+    "video_id": "4676",
+    "nome": "Runtime Ação",
+    "categorias": [
+      "Ação"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_action_bg.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-acao",
     "idioma": "pt-br",
     "paises_permitidos": [
       "BR"
@@ -134,18 +146,6 @@
     "paises_permitidos": [
       "BR"
     ]
-  },
-  "3484": {
-    "id": "3484",
-    "video_id": "3485",
-    "nome": "Runtime",
-    "categorias": [
-      "Runtime"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_en_1920x1080.jpg",
-    "pagina": "https://www.runtime.tv/linear/runtime-7",
-    "idioma": "en",
-    "paises_permitidos": []
   },
   "12048": {
     "id": "12048",
@@ -267,6 +267,18 @@
     "idioma": "es",
     "paises_permitidos": []
   },
+  "6581": {
+    "id": "6581",
+    "video_id": "6582",
+    "nome": "Runtime Series",
+    "categorias": [
+      "Runtime Spain"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/runtime-series",
+    "idioma": "es",
+    "paises_permitidos": []
+  },
   "6802": {
     "id": "6802",
     "video_id": "6803",
@@ -280,17 +292,5 @@
     "paises_permitidos": [
       "BR"
     ]
-  },
-  "6581": {
-    "id": "6581",
-    "video_id": "6582",
-    "nome": "Runtime Series",
-    "categorias": [
-      "Runtime Spain"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
-    "pagina": "https://www.runtime.tv/es/linear/runtime-series",
-    "idioma": "es",
-    "paises_permitidos": []
   }
 }

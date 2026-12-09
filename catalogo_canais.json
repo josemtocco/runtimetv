@@ -267,18 +267,6 @@
     "idioma": "es",
     "paises_permitidos": []
   },
-  "6581": {
-    "id": "6581",
-    "video_id": "6582",
-    "nome": "Runtime Series",
-    "categorias": [
-      "Runtime Spain"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
-    "pagina": "https://www.runtime.tv/es/linear/runtime-series",
-    "idioma": "es",
-    "paises_permitidos": []
-  },
   "6802": {
     "id": "6802",
     "video_id": "6803",
@@ -292,5 +280,17 @@
     "paises_permitidos": [
       "BR"
     ]
+  },
+  "6581": {
+    "id": "6581",
+    "video_id": "6582",
+    "nome": "Runtime Series",
+    "categorias": [
+      "Runtime Spain"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/runtime-series",
+    "idioma": "es",
+    "paises_permitidos": []
   }
 }

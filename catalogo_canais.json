@@ -67,32 +67,6 @@
       "BR"
     ]
   },
-  "12971": {
-    "id": "12971",
-    "video_id": "12972",
-    "nome": "Tratamento de Choque",
-    "categorias": [
-      "Comédia"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/c5320c0e-angermanagement_runtime_channeltitle_1920x1080.jpg",
-    "pagina": "https://www.runtime.tv/pt-br/linear/tratamento-de-choque",
-    "idioma": "pt-br",
-    "paises_permitidos": [
-      "BR"
-    ]
-  },
-  "13923": {
-    "id": "13923",
-    "video_id": "13924",
-    "nome": "Milenio Televisión",
-    "categorias": [
-      "News"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/QeC3XCHvkfJ5r1cyhW_5wyQ0Hs28MqxgN0gK712Mrug.jpg",
-    "pagina": "https://www.runtime.tv/es/linear/milenio-television",
-    "idioma": "es",
-    "paises_permitidos": []
-  },
   "2967": {
     "id": "2967",
     "video_id": "2968",
@@ -147,6 +121,60 @@
       "BR"
     ]
   },
+  "12971": {
+    "id": "12971",
+    "video_id": "12972",
+    "nome": "Tratamento de Choque",
+    "categorias": [
+      "Comédia"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/c5320c0e-angermanagement_runtime_channeltitle_1920x1080.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/tratamento-de-choque",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "13923": {
+    "id": "13923",
+    "video_id": "13924",
+    "nome": "Milenio Televisión",
+    "categorias": [
+      "News"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/QeC3XCHvkfJ5r1cyhW_5wyQ0Hs28MqxgN0gK712Mrug.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/milenio-television",
+    "idioma": "es",
+    "paises_permitidos": []
+  },
+  "6806": {
+    "id": "6806",
+    "video_id": "6807",
+    "nome": "Runtime Familia",
+    "categorias": [
+      "Família"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9_3_0.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-familia",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "6804": {
+    "id": "6804",
+    "video_id": "6805",
+    "nome": "Runtime Romance",
+    "categorias": [
+      "Romance"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-romance",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
   "12048": {
     "id": "12048",
     "video_id": "12049",
@@ -186,34 +214,6 @@
     "idioma": "es",
     "paises_permitidos": []
   },
-  "6806": {
-    "id": "6806",
-    "video_id": "6807",
-    "nome": "Runtime Familia",
-    "categorias": [
-      "Família"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9_3_0.jpg",
-    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-familia",
-    "idioma": "pt-br",
-    "paises_permitidos": [
-      "BR"
-    ]
-  },
-  "6804": {
-    "id": "6804",
-    "video_id": "6805",
-    "nome": "Runtime Romance",
-    "categorias": [
-      "Romance"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg",
-    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-romance",
-    "idioma": "pt-br",
-    "paises_permitidos": [
-      "BR"
-    ]
-  },
   "3269": {
     "id": "3269",
     "video_id": "3270",
@@ -223,18 +223,6 @@
     ],
     "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_ush_1920x1080_1.jpg",
     "pagina": "https://www.runtime.tv/es/linear/runtime-espanol",
-    "idioma": "es",
-    "paises_permitidos": []
-  },
-  "6581": {
-    "id": "6581",
-    "video_id": "6582",
-    "nome": "Runtime Series",
-    "categorias": [
-      "Runtime Spain"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
-    "pagina": "https://www.runtime.tv/es/linear/runtime-series",
     "idioma": "es",
     "paises_permitidos": []
   },
@@ -252,6 +240,18 @@
       "BR"
     ]
   },
+  "6581": {
+    "id": "6581",
+    "video_id": "6582",
+    "nome": "Runtime Series",
+    "categorias": [
+      "Runtime Spain"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/runtime-series",
+    "idioma": "es",
+    "paises_permitidos": []
+  },
   "11807": {
     "id": "11807",
     "video_id": "11808",
@@ -261,21 +261,6 @@
     ],
     "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/uLDVczoJETxKCu1UvzcUeCk5yNN8c-Dm2UuMf7ybPQw.jpg",
     "pagina": "https://www.runtime.tv/pt-br/linear/toon-goggles-em-portugues",
-    "idioma": "pt-br",
-    "paises_permitidos": [
-      "BR"
-    ]
-  },
-  "14529": {
-    "id": "14529",
-    "video_id": "14530",
-    "nome": "TV ZYN",
-    "categorias": [
-      "Entertainment",
-      "Teens"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/tv_zyn_thumbnail.jpg",
-    "pagina": "https://www.runtime.tv/pt-br/linear/tv-zyn",
     "idioma": "pt-br",
     "paises_permitidos": [
       "BR"
@@ -292,5 +277,20 @@
     "pagina": "https://www.runtime.tv/es/linear/nitro",
     "idioma": "es",
     "paises_permitidos": []
+  },
+  "14529": {
+    "id": "14529",
+    "video_id": "14530",
+    "nome": "TV ZYN",
+    "categorias": [
+      "Entertainment",
+      "Teens"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/tv_zyn_thumbnail.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/tv-zyn",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
   }
 }

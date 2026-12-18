@@ -93,20 +93,6 @@
     "idioma": "es",
     "paises_permitidos": []
   },
-  "2967": {
-    "id": "2967",
-    "video_id": "2968",
-    "nome": "Runtime",
-    "categorias": [
-      "Brazil"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
-    "pagina": "https://www.runtime.tv/pt-br/linear/runtime",
-    "idioma": "pt-br",
-    "paises_permitidos": [
-      "BR"
-    ]
-  },
   "3484": {
     "id": "3484",
     "video_id": "3485",
@@ -147,6 +133,20 @@
       "BR"
     ]
   },
+  "2967": {
+    "id": "2967",
+    "video_id": "2968",
+    "nome": "Runtime",
+    "categorias": [
+      "Brazil"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
   "12048": {
     "id": "12048",
     "video_id": "12049",
@@ -162,18 +162,6 @@
       "BR"
     ]
   },
-  "13919": {
-    "id": "13919",
-    "video_id": "13920",
-    "nome": "C4 en Alerta",
-    "categorias": [
-      "News"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/psl9-8liWInQ54YdieWyOXhQqJTJ3BSwQN2WKhTA4sc.jpg",
-    "pagina": "https://www.runtime.tv/linear/c4-en-alerta",
-    "idioma": "en",
-    "paises_permitidos": []
-  },
   "20389": {
     "id": "20389",
     "video_id": "20390",
@@ -184,6 +172,18 @@
     "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/LNKEeanyFUfndPOSDNDss7F3vyt9gsrHTQVAYw3K8_Q.jpg",
     "pagina": "https://www.runtime.tv/es/linear/xataka",
     "idioma": "es",
+    "paises_permitidos": []
+  },
+  "13919": {
+    "id": "13919",
+    "video_id": "13920",
+    "nome": "C4 en Alerta",
+    "categorias": [
+      "News"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/psl9-8liWInQ54YdieWyOXhQqJTJ3BSwQN2WKhTA4sc.jpg",
+    "pagina": "https://www.runtime.tv/linear/c4-en-alerta",
+    "idioma": "en",
     "paises_permitidos": []
   },
   "6804": {

@@ -93,6 +93,20 @@
     "idioma": "es",
     "paises_permitidos": []
   },
+  "2967": {
+    "id": "2967",
+    "video_id": "2968",
+    "nome": "Runtime",
+    "categorias": [
+      "Brazil"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
   "3484": {
     "id": "3484",
     "video_id": "3485",
@@ -128,20 +142,6 @@
     ],
     "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/br_comedy_bg.jpg",
     "pagina": "https://www.runtime.tv/pt-br/linear/runtime-comedia",
-    "idioma": "pt-br",
-    "paises_permitidos": [
-      "BR"
-    ]
-  },
-  "2967": {
-    "id": "2967",
-    "video_id": "2968",
-    "nome": "Runtime",
-    "categorias": [
-      "Brazil"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
-    "pagina": "https://www.runtime.tv/pt-br/linear/runtime",
     "idioma": "pt-br",
     "paises_permitidos": [
       "BR"
@@ -228,18 +228,6 @@
       "BR"
     ]
   },
-  "15611": {
-    "id": "15611",
-    "video_id": "15612",
-    "nome": "Nitro",
-    "categorias": [
-      "Deportes"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/Hnl6MS4-zTgHgX87Dr_Dbv7Qdjoq2dYBqxMxTvgKIko.jpg",
-    "pagina": "https://www.runtime.tv/es/linear/nitro",
-    "idioma": "es",
-    "paises_permitidos": []
-  },
   "14529": {
     "id": "14529",
     "video_id": "14530",
@@ -254,6 +242,18 @@
     "paises_permitidos": [
       "BR"
     ]
+  },
+  "15611": {
+    "id": "15611",
+    "video_id": "15612",
+    "nome": "Nitro",
+    "categorias": [
+      "Deportes"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/Hnl6MS4-zTgHgX87Dr_Dbv7Qdjoq2dYBqxMxTvgKIko.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/nitro",
+    "idioma": "es",
+    "paises_permitidos": []
   },
   "3269": {
     "id": "3269",

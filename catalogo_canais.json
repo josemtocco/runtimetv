@@ -162,18 +162,6 @@
       "BR"
     ]
   },
-  "20389": {
-    "id": "20389",
-    "video_id": "20390",
-    "nome": "Xataka",
-    "categorias": [
-      "High-Tech"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/LNKEeanyFUfndPOSDNDss7F3vyt9gsrHTQVAYw3K8_Q.jpg",
-    "pagina": "https://www.runtime.tv/es/linear/xataka",
-    "idioma": "es",
-    "paises_permitidos": []
-  },
   "13919": {
     "id": "13919",
     "video_id": "13920",
@@ -184,6 +172,18 @@
     "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/psl9-8liWInQ54YdieWyOXhQqJTJ3BSwQN2WKhTA4sc.jpg",
     "pagina": "https://www.runtime.tv/linear/c4-en-alerta",
     "idioma": "en",
+    "paises_permitidos": []
+  },
+  "20389": {
+    "id": "20389",
+    "video_id": "20390",
+    "nome": "Xataka",
+    "categorias": [
+      "High-Tech"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/LNKEeanyFUfndPOSDNDss7F3vyt9gsrHTQVAYw3K8_Q.jpg",
+    "pagina": "https://www.runtime.tv/es/linear/xataka",
+    "idioma": "es",
     "paises_permitidos": []
   },
   "6804": {

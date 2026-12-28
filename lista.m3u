@@ -48,7 +48,7 @@ https://mul-cea.otteravision.com/mul/cea/cea_720.m3u8
 https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8
 #EXTINF:-1 tvg-id="runtime.11708" tvg-name="Record News" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/record_news_thumbnail.png" group-title="News",Record News
 #EXTGRP:News
-https://rnw-rn-rewrite-source.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
+https://ov-static.otteravision.com/scte_v3/ottpri/3675/ottpri_ad_slate_3675_1080.m3u8
 #EXTINF:-1 tvg-id="runtime.12048" tvg-name="Moviesphere Brazil" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg" group-title="Romance",Moviesphere Brazil
 #EXTGRP:Romance
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178

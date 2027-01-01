@@ -147,6 +147,35 @@
       "BR"
     ]
   },
+  "12048": {
+    "id": "12048",
+    "video_id": "12049",
+    "nome": "Moviesphere Brazil",
+    "categorias": [
+      "Drama",
+      "Romance"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/moviesphere-brazil",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
+  "6804": {
+    "id": "6804",
+    "video_id": "6805",
+    "nome": "Runtime Romance",
+    "categorias": [
+      "Romance"
+    ],
+    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg",
+    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-romance",
+    "idioma": "pt-br",
+    "paises_permitidos": [
+      "BR"
+    ]
+  },
   "13919": {
     "id": "13919",
     "video_id": "13920",
@@ -184,35 +213,6 @@
     "pagina": "https://www.runtime.tv/linear/xataka",
     "idioma": "en",
     "paises_permitidos": []
-  },
-  "12048": {
-    "id": "12048",
-    "video_id": "12049",
-    "nome": "Moviesphere Brazil",
-    "categorias": [
-      "Drama",
-      "Romance"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/logo_0.jpg",
-    "pagina": "https://www.runtime.tv/pt-br/linear/moviesphere-brazil",
-    "idioma": "pt-br",
-    "paises_permitidos": [
-      "BR"
-    ]
-  },
-  "6804": {
-    "id": "6804",
-    "video_id": "6805",
-    "nome": "Runtime Romance",
-    "categorias": [
-      "Romance"
-    ],
-    "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9_2.jpg",
-    "pagina": "https://www.runtime.tv/pt-br/linear/runtime-romance",
-    "idioma": "pt-br",
-    "paises_permitidos": [
-      "BR"
-    ]
   },
   "11807": {
     "id": "11807",

@@ -1,5 +1,5 @@
 {
-  "data_utc": "2026-12-31T20:07:30.537580+00:00",
+  "data_utc": "2027-01-01T07:12:59.611794+00:00",
   "pais_catalogo": "BR",
   "tipo": "Canais ao vivo; não inclui filmes VOD",
   "validacao": "HLS, segmentos e abertura pela URL com User-Agent VLC, vídeo e áudio decodificados",
@@ -34,12 +34,12 @@
       "paginas": [
         {
           "inicio": 0,
-          "anunciados": "25",
+          "anunciados": "23",
           "retornados": 23
         },
         {
           "inicio": 23,
-          "anunciados": "25",
+          "anunciados": "23",
           "retornados": 0
         }
       ],
@@ -83,7 +83,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4687216,
+        "bytes": 4656384,
         "video_decodificado": true,
         "feed_direto": "https://rnw-rn-rewrite-source.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8",
         "quadros": 90,
@@ -120,7 +120,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4574604,
+        "bytes": 4631004,
         "video_decodificado": true,
         "feed_direto": "https://mul-cdmx.otteravision.com/mul/cdmx/cdmx_720.m3u8",
         "quadros": 90,
@@ -176,6 +176,44 @@
       "publicado": true
     },
     {
+      "id": "6800",
+      "video_id": "6801",
+      "nome": "CinEspanto",
+      "categorias": [
+        "Thriller"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_cinespanto_16x9_1.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/cinespanto",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+        "bytes": 4128480,
+        "video_decodificado": true,
+        "feed_direto": "https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8",
+        "quadros": 75,
+        "audio_confirmado": true,
+        "origem": "feed_direto_do_canal",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          },
+          {
+            "origem": "feed_direto_do_canal",
+            "status": "ativo",
+            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
       "id": "6814",
       "video_id": "6815",
       "nome": "Runtime Familia",
@@ -189,7 +227,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4196348,
+        "bytes": 4224924,
         "video_decodificado": true,
         "feed_direto": "https://run-runfl.otteravision.com/run/runfl/runfl_720.m3u8",
         "quadros": 75,
@@ -212,14 +250,50 @@
       "publicado": true
     },
     {
-      "id": "6800",
-      "video_id": "6801",
-      "nome": "CinEspanto",
+      "id": "13923",
+      "video_id": "13924",
+      "nome": "Milenio Televisión",
       "categorias": [
-        "Thriller"
+        "News"
       ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_cinespanto_16x9_1.jpg",
-      "pagina": "https://www.runtime.tv/pt-br/linear/cinespanto",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/QeC3XCHvkfJ5r1cyhW_5wyQ0Hs28MqxgN0gK712Mrug.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/milenio-television",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+        "bytes": 4575356,
+        "video_decodificado": true,
+        "feed_direto": "https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8",
+        "quadros": 90,
+        "audio_confirmado": true,
+        "origem": "feed_direto_do_canal",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          },
+          {
+            "origem": "feed_direto_do_canal",
+            "status": "ativo",
+            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "4677",
+      "video_id": "4678",
+      "nome": "Runtime Comédia",
+      "categorias": [
+        "Comédia"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/br_comedy_bg.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/runtime-comedia",
       "idioma": "pt-br",
       "paises_permitidos": [
         "BR"
@@ -227,15 +301,89 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4276248,
+        "bytes": 4043692,
         "video_decodificado": true,
-        "feed_direto": "https://run-th-br.otteravision.com/run/th_br/th_br_720.m3u8",
+        "feed_direto": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8",
         "quadros": 75,
         "audio_confirmado": true,
         "origem": "feed_direto_do_canal",
         "tentativas": [
           {
-            "origem": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html",
+            "origem": "https://www.olhosnatv.com.br/2019/04/runtime-comedia.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          },
+          {
+            "origem": "feed_direto_do_canal",
+            "status": "ativo",
+            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "3484",
+      "video_id": "3485",
+      "nome": "Runtime",
+      "categorias": [
+        "Runtime"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_en_1920x1080.jpg",
+      "pagina": "https://www.runtime.tv/linear/runtime-7",
+      "idioma": "en",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+        "bytes": 4113252,
+        "video_decodificado": true,
+        "feed_direto": "",
+        "quadros": 72,
+        "audio_confirmado": true,
+        "origem": "entrada_publica_ottera",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          },
+          {
+            "origem": "entrada_publica_ottera_player_url",
+            "status": "ativo",
+            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "2967",
+      "video_id": "2968",
+      "nome": "Runtime",
+      "categorias": [
+        "Brazil"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/runtime",
+      "idioma": "pt-br",
+      "paises_permitidos": [
+        "BR"
+      ],
+      "teste": {
+        "status": "ativo",
+        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+        "bytes": 4417248,
+        "video_decodificado": true,
+        "feed_direto": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8",
+        "quadros": 75,
+        "audio_confirmado": true,
+        "origem": "feed_direto_do_canal",
+        "tentativas": [
+          {
+            "origem": "https://www.olhosnatv.com.br/2022/02/runtime.html",
             "status": "ativo",
             "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
           },
@@ -270,116 +418,6 @@
       "publicado": false
     },
     {
-      "id": "13923",
-      "video_id": "13924",
-      "nome": "Milenio Televisión",
-      "categorias": [
-        "News"
-      ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/QeC3XCHvkfJ5r1cyhW_5wyQ0Hs28MqxgN0gK712Mrug.jpg",
-      "pagina": "https://www.runtime.tv/es/linear/milenio-television",
-      "idioma": "es",
-      "paises_permitidos": [],
-      "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4654880,
-        "video_decodificado": true,
-        "feed_direto": "https://mul-mt-runtime.otteravision.com/mul/mt/mt_720.m3u8",
-        "quadros": 90,
-        "audio_confirmado": true,
-        "origem": "feed_direto_do_canal",
-        "tentativas": [
-          {
-            "origem": "entrada_publica_ottera",
-            "status": "ativo",
-            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
-          },
-          {
-            "origem": "feed_direto_do_canal",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
-          }
-        ]
-      },
-      "falhas_consecutivas": 0,
-      "publicado": true
-    },
-    {
-      "id": "2967",
-      "video_id": "2968",
-      "nome": "Runtime",
-      "categorias": [
-        "Brazil"
-      ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_br_1920x1080_0.jpg",
-      "pagina": "https://www.runtime.tv/pt-br/linear/runtime",
-      "idioma": "pt-br",
-      "paises_permitidos": [
-        "BR"
-      ],
-      "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4085428,
-        "video_decodificado": true,
-        "feed_direto": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8",
-        "quadros": 75,
-        "audio_confirmado": true,
-        "origem": "feed_direto_do_canal",
-        "tentativas": [
-          {
-            "origem": "https://www.olhosnatv.com.br/2022/02/runtime.html",
-            "status": "ativo",
-            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
-          },
-          {
-            "origem": "feed_direto_do_canal",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
-          }
-        ]
-      },
-      "falhas_consecutivas": 0,
-      "publicado": true
-    },
-    {
-      "id": "3484",
-      "video_id": "3485",
-      "nome": "Runtime",
-      "categorias": [
-        "Runtime"
-      ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_en_1920x1080.jpg",
-      "pagina": "https://www.runtime.tv/linear/runtime-7",
-      "idioma": "en",
-      "paises_permitidos": [],
-      "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4102160,
-        "video_decodificado": true,
-        "feed_direto": "",
-        "quadros": 72,
-        "audio_confirmado": true,
-        "origem": "entrada_publica_ottera",
-        "tentativas": [
-          {
-            "origem": "entrada_publica_ottera",
-            "status": "ativo",
-            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
-          },
-          {
-            "origem": "entrada_publica_ottera_player_url",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
-          }
-        ]
-      },
-      "falhas_consecutivas": 0,
-      "publicado": true
-    },
-    {
       "id": "4675",
       "video_id": "4676",
       "nome": "Runtime Ação",
@@ -395,7 +433,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4375888,
+        "bytes": 4203116,
         "video_decodificado": true,
         "feed_direto": "https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8",
         "quadros": 75,
@@ -418,14 +456,50 @@
       "publicado": true
     },
     {
-      "id": "4677",
-      "video_id": "4678",
-      "nome": "Runtime Comédia",
+      "id": "13919",
+      "video_id": "13920",
+      "nome": "C4 en Alerta",
       "categorias": [
-        "Comédia"
+        "News"
       ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/br_comedy_bg.jpg",
-      "pagina": "https://www.runtime.tv/pt-br/linear/runtime-comedia",
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/psl9-8liWInQ54YdieWyOXhQqJTJ3BSwQN2WKhTA4sc.jpg",
+      "pagina": "https://www.runtime.tv/linear/c4-en-alerta",
+      "idioma": "en",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+        "bytes": 4680448,
+        "video_decodificado": true,
+        "feed_direto": "https://mul-cea.otteravision.com/mul/cea/cea_720.m3u8",
+        "quadros": 90,
+        "audio_confirmado": true,
+        "origem": "feed_direto_do_canal",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          },
+          {
+            "origem": "feed_direto_do_canal",
+            "status": "ativo",
+            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "6806",
+      "video_id": "6807",
+      "nome": "Runtime Familia",
+      "categorias": [
+        "Família"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9_3_0.jpg",
+      "pagina": "https://www.runtime.tv/pt-br/linear/runtime-familia",
       "idioma": "pt-br",
       "paises_permitidos": [
         "BR"
@@ -433,15 +507,51 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 3971312,
+        "bytes": 4070952,
         "video_decodificado": true,
-        "feed_direto": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8",
+        "feed_direto": "https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8",
         "quadros": 75,
         "audio_confirmado": true,
         "origem": "feed_direto_do_canal",
         "tentativas": [
           {
-            "origem": "https://www.olhosnatv.com.br/2019/04/runtime-comedia.html",
+            "origem": "https://www.olhosnatv.com.br/2019/07/runtime-familia.html",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          },
+          {
+            "origem": "feed_direto_do_canal",
+            "status": "ativo",
+            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "20389",
+      "video_id": "20390",
+      "nome": "Xataka",
+      "categorias": [
+        "High-Tech"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/LNKEeanyFUfndPOSDNDss7F3vyt9gsrHTQVAYw3K8_Q.jpg",
+      "pagina": "https://www.runtime.tv/linear/xataka",
+      "idioma": "en",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+        "bytes": 4668792,
+        "video_decodificado": true,
+        "feed_direto": "https://wbd-xat.otteravision.com/wbd/xat/xat_720.m3u8",
+        "quadros": 75,
+        "audio_confirmado": true,
+        "origem": "feed_direto_do_canal",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
             "status": "ativo",
             "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
           },
@@ -489,78 +599,6 @@
       "publicado": true
     },
     {
-      "id": "20389",
-      "video_id": "20390",
-      "nome": "Xataka",
-      "categorias": [
-        "High-Tech"
-      ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/LNKEeanyFUfndPOSDNDss7F3vyt9gsrHTQVAYw3K8_Q.jpg",
-      "pagina": "https://www.runtime.tv/es/linear/xataka",
-      "idioma": "es",
-      "paises_permitidos": [],
-      "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4412172,
-        "video_decodificado": true,
-        "feed_direto": "https://wbd-xat.otteravision.com/wbd/xat/xat_720.m3u8",
-        "quadros": 75,
-        "audio_confirmado": true,
-        "origem": "feed_direto_do_canal",
-        "tentativas": [
-          {
-            "origem": "entrada_publica_ottera",
-            "status": "ativo",
-            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
-          },
-          {
-            "origem": "feed_direto_do_canal",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
-          }
-        ]
-      },
-      "falhas_consecutivas": 0,
-      "publicado": true
-    },
-    {
-      "id": "13919",
-      "video_id": "13920",
-      "nome": "C4 en Alerta",
-      "categorias": [
-        "News"
-      ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/psl9-8liWInQ54YdieWyOXhQqJTJ3BSwQN2WKhTA4sc.jpg",
-      "pagina": "https://www.runtime.tv/linear/c4-en-alerta",
-      "idioma": "en",
-      "paises_permitidos": [],
-      "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4600924,
-        "video_decodificado": true,
-        "feed_direto": "https://mul-cea.otteravision.com/mul/cea/cea_720.m3u8",
-        "quadros": 90,
-        "audio_confirmado": true,
-        "origem": "feed_direto_do_canal",
-        "tentativas": [
-          {
-            "origem": "entrada_publica_ottera",
-            "status": "ativo",
-            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
-          },
-          {
-            "origem": "feed_direto_do_canal",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
-          }
-        ]
-      },
-      "falhas_consecutivas": 0,
-      "publicado": true
-    },
-    {
       "id": "6804",
       "video_id": "6805",
       "nome": "Runtime Romance",
@@ -576,7 +614,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4255004,
+        "bytes": 4220600,
         "video_decodificado": true,
         "feed_direto": "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8",
         "quadros": 75,
@@ -585,44 +623,6 @@
         "tentativas": [
           {
             "origem": "https://www.olhosnatv.com.br/2019/04/runtime-romance.html",
-            "status": "ativo",
-            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
-          },
-          {
-            "origem": "feed_direto_do_canal",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
-          }
-        ]
-      },
-      "falhas_consecutivas": 0,
-      "publicado": true
-    },
-    {
-      "id": "6806",
-      "video_id": "6807",
-      "nome": "Runtime Familia",
-      "categorias": [
-        "Família"
-      ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_familia_16x9_3_0.jpg",
-      "pagina": "https://www.runtime.tv/pt-br/linear/runtime-familia",
-      "idioma": "pt-br",
-      "paises_permitidos": [
-        "BR"
-      ],
-      "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4173976,
-        "video_decodificado": true,
-        "feed_direto": "https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8",
-        "quadros": 75,
-        "audio_confirmado": true,
-        "origem": "feed_direto_do_canal",
-        "tentativas": [
-          {
-            "origem": "https://www.olhosnatv.com.br/2019/07/runtime-familia.html",
             "status": "ativo",
             "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
           },
@@ -652,7 +652,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4654504,
+        "bytes": 4888564,
         "video_decodificado": true,
         "feed_direto": "https://tg-tg-br.otteravision.com/tg/tg_br/tg_br_720.m3u8",
         "quadros": 90,
@@ -688,7 +688,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4524596,
+        "bytes": 4417436,
         "video_decodificado": true,
         "feed_direto": "https://azt-dep.otteravision.com/azt/dep/dep_720p_high.m3u8",
         "quadros": 90,
@@ -697,6 +697,78 @@
         "tentativas": [
           {
             "origem": "player_runtime",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          },
+          {
+            "origem": "feed_direto_do_canal",
+            "status": "ativo",
+            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "3269",
+      "video_id": "3270",
+      "nome": "Runtime Español",
+      "categorias": [
+        "Runtime"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_ush_1920x1080_1.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/runtime-espanol",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+        "bytes": 4168148,
+        "video_decodificado": true,
+        "feed_direto": "https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8",
+        "quadros": 75,
+        "audio_confirmado": true,
+        "origem": "feed_direto_do_canal",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
+            "status": "ativo",
+            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
+          },
+          {
+            "origem": "feed_direto_do_canal",
+            "status": "ativo",
+            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
+          }
+        ]
+      },
+      "falhas_consecutivas": 0,
+      "publicado": true
+    },
+    {
+      "id": "6581",
+      "video_id": "6582",
+      "nome": "Runtime Series",
+      "categorias": [
+        "Runtime Spain"
+      ],
+      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
+      "pagina": "https://www.runtime.tv/es/linear/runtime-series",
+      "idioma": "es",
+      "paises_permitidos": [],
+      "teste": {
+        "status": "ativo",
+        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
+        "bytes": 3841968,
+        "video_decodificado": true,
+        "feed_direto": "https://run-rss.otteravision.com/run/rss/rss_720.m3u8",
+        "quadros": 75,
+        "audio_confirmado": true,
+        "origem": "feed_direto_do_canal",
+        "tentativas": [
+          {
+            "origem": "entrada_publica_ottera",
             "status": "ativo",
             "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
           },
@@ -732,42 +804,6 @@
       "publicado": false
     },
     {
-      "id": "3269",
-      "video_id": "3270",
-      "nome": "Runtime Español",
-      "categorias": [
-        "Runtime"
-      ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_ush_1920x1080_1.jpg",
-      "pagina": "https://www.runtime.tv/es/linear/runtime-espanol",
-      "idioma": "es",
-      "paises_permitidos": [],
-      "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4443756,
-        "video_decodificado": true,
-        "feed_direto": "https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8",
-        "quadros": 75,
-        "audio_confirmado": true,
-        "origem": "feed_direto_do_canal",
-        "tentativas": [
-          {
-            "origem": "entrada_publica_ottera",
-            "status": "ativo",
-            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
-          },
-          {
-            "origem": "feed_direto_do_canal",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
-          }
-        ]
-      },
-      "falhas_consecutivas": 0,
-      "publicado": true
-    },
-    {
       "id": "6802",
       "video_id": "6803",
       "nome": "Runtime Crime",
@@ -783,7 +819,7 @@
       "teste": {
         "status": "ativo",
         "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4123780,
+        "bytes": 4010792,
         "video_decodificado": true,
         "feed_direto": "https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8",
         "quadros": 75,
@@ -792,42 +828,6 @@
         "tentativas": [
           {
             "origem": "https://www.olhosnatv.com.br/2019/04/runtime-crime.html",
-            "status": "ativo",
-            "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
-          },
-          {
-            "origem": "feed_direto_do_canal",
-            "status": "ativo",
-            "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados"
-          }
-        ]
-      },
-      "falhas_consecutivas": 0,
-      "publicado": true
-    },
-    {
-      "id": "6581",
-      "video_id": "6582",
-      "nome": "Runtime Series",
-      "categorias": [
-        "Runtime Spain"
-      ],
-      "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
-      "pagina": "https://www.runtime.tv/es/linear/runtime-series",
-      "idioma": "es",
-      "paises_permitidos": [],
-      "teste": {
-        "status": "ativo",
-        "motivo": "HLS aberto pela URL com User-Agent VLC; vídeo e áudio decodificados",
-        "bytes": 4197852,
-        "video_decodificado": true,
-        "feed_direto": "https://run-rss.otteravision.com/run/rss/rss_720.m3u8",
-        "quadros": 75,
-        "audio_confirmado": true,
-        "origem": "feed_direto_do_canal",
-        "tentativas": [
-          {
-            "origem": "entrada_publica_ottera",
             "status": "ativo",
             "motivo": "Manifesto + segmentos + quadro de vídeo decodificado"
           },
